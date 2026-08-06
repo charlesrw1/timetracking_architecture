@@ -19,6 +19,7 @@ than silently dropped, so the user finds out their correction went stale.
 
 from __future__ import annotations
 
+import hashlib
 import uuid
 from datetime import datetime
 from typing import Any
@@ -231,6 +232,23 @@ def _op_merge(blocks: list[Block], op: dict[str, Any],
     return keep, True
 
 
+def new_block_id() -> str:
+    """A fresh id for a hand-created block, minted once when the op is written."""
+    return f"manual-{uuid.uuid4().hex[:8]}"
+
+
+def _replayed_id(op: dict[str, Any]) -> str:
+    """A stable id for a create op that was written without one.
+
+    Ops are replayed on every read of the day, so a random id here would be a
+    different id each time: the block the user is looking at would not exist by
+    the time they edited it, and every follow-up op against it would go stale.
+    Derive it from the op's own content instead, which does not change.
+    """
+    seed = f"{op.get('seq')}|{op.get('at')}|{op.get('start')}|{op.get('end')}"
+    return f"manual-{hashlib.sha1(seed.encode('utf-8')).hexdigest()[:8]}"
+
+
 def _op_create(blocks: list[Block], op: dict[str, Any], cfg: Config) -> list[Block]:
     start = parse_dt(op["start"])
     end = parse_dt(op["end"])
@@ -238,7 +256,7 @@ def _op_create(blocks: list[Block], op: dict[str, Any], cfg: Config) -> list[Blo
         raise ValueError("end must be after start")
 
     block = Block(
-        id=op.get("block_id") or f"manual-{uuid.uuid4().hex[:8]}",
+        id=op.get("block_id") or _replayed_id(op),
         start=start,
         end=end,
         category=op.get("category", "unknown"),

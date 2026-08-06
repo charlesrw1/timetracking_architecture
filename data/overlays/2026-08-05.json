@@ -10,42 +10,71 @@
       "notes": "",
       "reason": "added by hand in the dashboard",
       "at": "2026-08-05T23:44:24-07:00",
-      "seq": 1
+      "seq": 1,
+      "block_id": "manual-ae022548"
     },
     {
-      "op": "set_times",
-      "block_id": "manual-4e8b1fe1",
-      "start": "2026-08-05T08:00:00-07:00",
-      "end": "2026-08-05T10:00:00-07:00",
-      "at": "2026-08-05T23:44:31-07:00",
+      "op": "delete",
+      "block_id": "manual-ae022548",
+      "at": "2026-08-05T23:48:41-07:00",
       "seq": 2
     },
     {
-      "op": "set_times",
-      "block_id": "manual-f0c13af0",
-      "start": "2026-08-05T08:00:00-07:00",
-      "end": "2026-08-05T10:00:00-07:00",
-      "at": "2026-08-05T23:44:39-07:00",
-      "seq": 3
+      "op": "create",
+      "start": "2026-08-05T11:00:00-07:00",
+      "end": "2026-08-05T12:59:00-07:00",
+      "category": "cad",
+      "project": "unassigned",
+      "notes": "",
+      "reason": "added by hand in the dashboard",
+      "at": "2026-08-05T23:49:02-07:00",
+      "seq": 3,
+      "block_id": "manual-b8b2c468"
     },
     {
       "op": "delete",
-      "block_id": "manual-87056f58",
-      "at": "2026-08-05T23:44:45-07:00",
+      "block_id": "manual-b8b2c468",
+      "at": "2026-08-05T23:51:15-07:00",
       "seq": 4
     },
     {
-      "op": "delete",
-      "block_id": "manual-cec18df7",
-      "at": "2026-08-05T23:44:57-07:00",
-      "seq": 5
+      "op": "create",
+      "start": "2026-08-05T11:00:00-07:00",
+      "end": "2026-08-05T11:59:00-07:00",
+      "category": "cad",
+      "project": "unassigned",
+      "notes": "",
+      "reason": "added by hand in the dashboard",
+      "at": "2026-08-05T23:51:24-07:00",
+      "seq": 5,
+      "block_id": "manual-1012644e"
+    },
+    {
+      "op": "set_times",
+      "block_id": "manual-1012644e",
+      "start": "2026-08-05T11:00:00-07:00",
+      "end": "2026-08-05T13:15:00-07:00",
+      "at": "2026-08-05T23:51:30-07:00",
+      "seq": 6
     },
     {
       "op": "delete",
-      "block_id": "manual-57a77636",
-      "at": "2026-08-05T23:46:15-07:00",
-      "seq": 6
+      "block_id": "manual-1012644e",
+      "at": "2026-08-05T23:51:33-07:00",
+      "seq": 7
+    },
+    {
+      "op": "create",
+      "start": "2026-08-05T10:00:00-07:00",
+      "end": "2026-08-05T11:59:00-07:00",
+      "category": "cad",
+      "project": "unassigned",
+      "notes": "",
+      "reason": "added by hand in the dashboard",
+      "at": "2026-08-05T23:51:43-07:00",
+      "seq": 8,
+      "block_id": "manual-e45a9b85"
     }
   ],
-  "updated_at": "2026-08-05T23:46:15-07:00"
+  "updated_at": "2026-08-05T23:51:43-07:00"
 }

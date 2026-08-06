@@ -23,6 +23,7 @@ from typing import Any, Iterator
 
 from .config import Config, load_config
 from .model import DayBundle, ResolvedDay, parse_day
+from .overlay import new_block_id
 
 
 class Store:
@@ -131,6 +132,11 @@ class Store:
         op = dict(op)
         op.setdefault("at", datetime.now(self.cfg.tz).isoformat(timespec="seconds"))
         op.setdefault("seq", len(overlay["ops"]) + 1)
+        if (op.get("op") or op.get("kind")) == "create":
+            # Pin the new block's id here, once, rather than letting the replay
+            # invent one: the id has to be the same on every read of the day or
+            # later edits to that block cannot find it.
+            op.setdefault("block_id", new_block_id())
         overlay["ops"].append(op)
         self.save_overlay(day, overlay)
         return overlay
