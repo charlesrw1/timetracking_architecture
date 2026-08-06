@@ -10,7 +10,8 @@ by eye.
 So this module compacts. The hard rule is that it compacts using **identity and
 arithmetic only**:
 
-    * it groups spans that are byte-identical in app and title
+    * it groups spans that are identical in app and title, ignoring decoration
+      the owning program animates into its own title bar
     * it cuts the timeline where the clock says there was a gap
     * it adds up seconds and counts occurrences
 
@@ -29,17 +30,67 @@ folder, check who the email went to.
 
 from __future__ import annotations
 
+import re
+import unicodedata
+from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime
 
 from .config import Config
 from .model import DayBundle, Event, Span
 
-#: Titles contributing less than this share of a cluster are summarised as a
-#: tail rather than listed. Purely a display budget -- the spans are still in
-#: the bundle, and `--raw` prints every one.
-TAIL_SHARE = 0.02
-TAIL_MIN_S = 45.0
+#: Enough titles are listed per cluster to account for this much of its focused
+#: time, subject to the row bounds below; the rest is summarised as a tail.
+#: Coverage rather than a fixed second-threshold, so a 20-minute cluster and an
+#: 8-hour one both get listed down to the point where the remainder stops
+#: mattering. Purely a display budget -- the spans are still in the bundle, and
+#: `--raw` prints every one.
+TAIL_COVERAGE = 0.85
+MIN_ROWS = 3
+MAX_ROWS = 14
+
+#: Unicode categories for symbols that carry no text: So (other symbol, which
+#: is where braille spinner frames and dingbats live), Sk (modifier symbol) and
+#: Cf (format). A title cannot *begin* with one of these meaningfully, so a
+#: leading run of them is decoration rather than content.
+#:
+#: Note what this is not: a vocabulary. No word, app or program is named, and
+#: nothing here reads what a title says. A program that animates a spinner into
+#: its own title bar emits a distinct title per frame -- one observed day had
+#: 1986 events across two frames of a single task -- and that inflates exactly
+#: the distinct-title and switch counts the judgement layer reads task
+#: boundaries from. Collapsing the frames is identity repair, not
+#: interpretation: it is one window whose owner is animating.
+_DECORATION_CATEGORIES = {"So", "Sk", "Cf"}
+
+#: A trailing " - <program name>" is stripped when most titles from that app
+#: share it, so the boilerplate is derived from the day's own data rather than
+#: from a table of programs. The `[app]` tag already carries it.
+#:
+#: Most, not all: a browser showing a bare `Mozilla Firefox` window is one
+#: title without the suffix, and requiring unanimity lets that single outlier
+#: keep the boilerplate on all the others.
+_TRAILING_SEGMENT = re.compile(r"\s*[-–—|:·•]\s+([^-–—|:·•]+)$")
+BOILERPLATE_SHARE = 0.6
+
+
+def normalize_title(title: str) -> str:
+    """Strip leading animated decoration so one window reads as one title.
+
+    Only a leading run of symbol characters goes; punctuation is left alone,
+    because it is load-bearing often enough to matter -- Notepad++ marks an
+    unsaved file with `*`, and `[Draft] Letter` would be mangled into
+    `Draft] Letter` by anything blunter.
+    """
+    if not title:
+        return ""
+    i = 0
+    for ch in title:
+        if ch.isspace() or unicodedata.category(ch) in _DECORATION_CATEGORIES:
+            i += 1
+        else:
+            break
+    return title[i:].strip() or title.strip()
 
 
 # ---------------------------------------------------------------------------
@@ -114,7 +165,15 @@ class FocusCluster:
 
     @property
     def switches(self) -> int:
-        return max(0, len(self.spans) - 1)
+        """Focus changes that actually landed somewhere else.
+
+        Counted over normalised titles, not raw spans: a program repainting a
+        spinner into its title bar is not the user switching windows, and
+        counting it as one made this number-per-minute useless on exactly the
+        long stretches the judgement layer most needs to read.
+        """
+        keys = [(s.app, normalize_title(s.label)) for s in self.spans]
+        return sum(1 for a, b in zip(keys, keys[1:]) if a != b)
 
     @property
     def switches_per_min(self) -> float:
@@ -124,10 +183,11 @@ class FocusCluster:
     def totals(self) -> list[TitleTotal]:
         by_key: dict[tuple[str, str], TitleTotal] = {}
         for span in self.spans:
-            key = (span.app, span.label)
+            title = normalize_title(span.label)
+            key = (span.app, title)
             entry = by_key.get(key)
             if entry is None:
-                entry = TitleTotal(app=span.app, title=span.label)
+                entry = TitleTotal(app=span.app, title=title)
                 by_key[key] = entry
             entry.add(span)
         return sorted(by_key.values(), key=lambda t: t.seconds, reverse=True)
@@ -216,8 +276,67 @@ def _clock(dt: datetime) -> str:
     return dt.strftime("%H:%M")
 
 
+def shared_suffixes(clusters: list[FocusCluster]) -> dict[str, str]:
+    """Per-app trailing boilerplate, derived from the day rather than a table.
+
+    Firefox ends its titles ` - Mozilla Firefox`, Notepad++ ends its titles
+    ` - Notepad++`. Which apps do this is not knowledge worth hard-coding, and
+    hard-coding it would be a judgement smuggled into the data layer. Take the
+    separator-delimited last segment of each title instead and keep the one
+    most of that app's titles agree on. Cutting only at a separator is what
+    stops a merely common word being sliced out mid-phrase.
+    """
+    by_app: dict[str, set[str]] = {}
+    for cluster in clusters:
+        for total in cluster.totals():
+            if total.title:
+                by_app.setdefault(total.app, set()).add(total.title)
+
+    out: dict[str, str] = {}
+    for app, titles in by_app.items():
+        if len(titles) < 3:
+            continue        # too few titles to tell boilerplate from coincidence
+        counts = Counter()
+        for title in titles:
+            match = _TRAILING_SEGMENT.search(title)
+            if match:
+                counts[match.group(1).strip()] += 1
+        if not counts:
+            continue
+        name, seen = counts.most_common(1)[0]
+        if seen >= 2 and seen >= BOILERPLATE_SHARE * len(titles):
+            out[app] = name
+    return out
+
+
+def strip_boilerplate(title: str, name: str | None) -> str:
+    """Drop a trailing ` - <name>` from one title, never down to nothing."""
+    if not name:
+        return title
+    match = _TRAILING_SEGMENT.search(title)
+    if not match or match.group(1).strip() != name:
+        return title
+    return title[: match.start()].strip() or title
+
+
+def _select(totals: list[TitleTotal], focus_s: float) -> tuple[list[TitleTotal],
+                                                               list[TitleTotal]]:
+    """Split titles into the ones worth a line each and a summarised tail."""
+    shown: list[TitleTotal] = []
+    running = 0.0
+    for total in totals:
+        if len(shown) >= MAX_ROWS:
+            break
+        if len(shown) >= MIN_ROWS and focus_s and running >= TAIL_COVERAGE * focus_s:
+            break
+        shown.append(total)
+        running += total.seconds
+    return shown, [t for t in totals if t not in shown]
+
+
 def render_clusters(clusters: list[FocusCluster]) -> list[str]:
     out: list[str] = []
+    suffixes = shared_suffixes(clusters)
     for i, cluster in enumerate(clusters, 1):
         totals = cluster.totals()
         head = (
@@ -230,16 +349,17 @@ def render_clusters(clusters: list[FocusCluster]) -> list[str]:
         )
         out.append(head)
 
-        threshold = max(TAIL_MIN_S, cluster.focus_s * TAIL_SHARE)
-        shown = [t for t in totals if t.seconds >= threshold] or totals[:1]
-        tail = [t for t in totals if t not in shown]
+        shown, tail = _select(totals, cluster.focus_s)
 
         for t in shown:
             share = 100 * t.seconds / cluster.focus_s if cluster.focus_s else 0
             mark = f" x{t.occurrences}" if t.interleaved else ""
+            title = strip_boilerplate(t.title, suffixes.get(t.app))
+            assert t.first is not None and t.last is not None  # totals() always calls add()
+            span = f"{_clock(t.first)}-{_clock(t.last)}"
             out.append(
-                f"    {fmt_dur(t.seconds):>7} {share:4.0f}%{mark:<5} "
-                f"[{t.app or '?'}] {t.title or '(no title)'}"
+                f"    {fmt_dur(t.seconds):>7} {share:4.0f}%{mark:<5} {span} "
+                f"[{t.app or '?'}] {title or '(no title)'}"
             )
         if tail:
             tail_s = sum(t.seconds for t in tail)

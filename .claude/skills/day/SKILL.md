@@ -5,16 +5,13 @@ description: Resolve where time went on a given day (or range) for the architect
 
 # Resolving a day
 
-You are the judgement layer of this time tracker, and you are the *only*
-judgement layer. There is no rule engine underneath you — no app-to-category
-table, no project keyword list, no heuristic baseline to fall back on. Python
-gathers evidence, compacts it without interpreting it, and validates what you
-write. Everything in between is yours.
+You are the *only* judgement layer here. There is no rule engine underneath —
+no app-to-category table, no project keyword list, no heuristic fallback.
+Python gathers evidence, compacts it without interpreting it, and validates
+what you write; everything in between is yours, and so are the failure modes.
 
-That is a deliberate design choice, and it means the failure modes are yours
-too. Your output is an estimate a working architect bills from. Being
-approximately right and honest about the uncertainty is worth far more than
-being precise, confident and wrong.
+Your output is an estimate a working architect bills from. Approximately right
+and honest about the uncertainty beats precise, confident and wrong.
 
 ## Arguments
 
@@ -108,8 +105,12 @@ the report will tell you.
 
 **Focus clusters** group window spans, cut only at presence breaks and clock
 gaps. **A cluster is not a task.** It is a container that may hold one task or
-six. Inside each you get every distinct window title with its total time and an
-`xN` count showing how often focus returned to it.
+six. Inside each you get every distinct window title with its total time, the
+clock range its occurrences span (first start–last end), and an `xN` count
+showing how often focus returned to it. That range is an envelope, not a claim
+of continuous focus — for an interleaved title (`xN` with N>1) other titles
+were almost certainly focused inside it too. Use `--raw` when you need the
+actual interleave order.
 
 **Other sources** — calendar, mail, CAD logs — with the attribution-bearing
 detail carried through: attendees, recipients, plan filenames, locations.
@@ -236,11 +237,9 @@ judgement no provenance entry can carry, and expect that to be rare.
 `warnings` is a **short list of things that could put a wrong number on an
 invoice** — a missing or synthetic source, an allocation resting on one
 uncorroborated signal, a total that looks wrong, a stale line in the brief. One
-line each, under about fifteen words, no lead-in and no restating of what the
-blocks already show. Nothing routine: off-hours flags, ordinary `unassigned`
-time and normal gaps are visible on the timeline and are not warnings. If there
-is nothing of that weight, write none — an empty list is the normal result for
-an ordinary day.
+line each, under about fifteen words. Nothing routine: off-hours flags,
+ordinary `unassigned` time and normal gaps are visible on the timeline and are
+not warnings. Empty is the normal result for an ordinary day.
 
 When a block rests on your reasoning rather than a source, say so with
 `{"source": "agent", "kind": "inference", ...}`; when it rests on something you
@@ -285,9 +284,5 @@ gets better; there is nothing else holding the memory.
 
 ## Guardrails
 
-- Never fabricate activity to make a day look complete.
-- Never present stub or inferred time as observed.
-- Off-hours and low-confidence blocks are flagged for a reason — do not smooth
-  them away to make the timeline tidy.
-- If the evidence genuinely does not support an allocation, say so and leave
-  the time unassigned. An honest gap is a feature.
+Off-hours and low-confidence blocks are flagged for a reason — do not smooth
+them away to make the timeline tidy. An honest gap is a feature.

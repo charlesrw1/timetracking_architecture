@@ -2,7 +2,7 @@
   "schema": 1,
   "day": "2026-08-05",
   "timezone": "America/Los_Angeles",
-  "generated_at": "2026-08-05T23:25:09-07:00",
+  "generated_at": "2026-08-06T00:29:20-07:00",
   "backfill": false,
   "sources": [
     {
@@ -54,10 +54,10 @@
       "name": "activitywatch",
       "available": true,
       "mode": "live",
-      "event_count": 353,
-      "span_count": 118,
+      "event_count": 508,
+      "span_count": 184,
       "reason": "",
-      "detail": "351 window events in 2 presence run(s), 1.5h observed at the machine, 1.0h focused"
+      "detail": "506 window events in 2 presence run(s), 2.1h observed at the machine, 1.5h focused"
     }
   ],
   "spans": [
@@ -1639,6 +1639,864 @@
         "app": "WindowsTerminal.exe",
         "title": "✳ Run daily skill and regenerate log"
       }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:24:50-07:00",
+      "end": "2026-08-05T23:25:11-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:25:12-07:00",
+      "end": "2026-08-05T23:25:44-07:00",
+      "label": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:25:52-07:00",
+      "end": "2026-08-05T23:28:37-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:28:40-07:00",
+      "end": "2026-08-05T23:29:01-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:29:07-07:00",
+      "end": "2026-08-05T23:29:26-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:29:45-07:00",
+      "end": "2026-08-05T23:29:50-07:00",
+      "label": "Show HN: AI watched my screen for a year. Weather beat sleep | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: AI watched my screen for a year. Weather beat sleep | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:29:51-07:00",
+      "end": "2026-08-05T23:30:04-07:00",
+      "label": "AI Tracked My Screen for a Year: Here’s the Productivity Data — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "AI Tracked My Screen for a Year: Here’s the Productivity Data — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:30:05-07:00",
+      "end": "2026-08-05T23:30:12-07:00",
+      "label": "DoneThat | Double your productivity — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "DoneThat | Double your productivity — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:30:13-07:00",
+      "end": "2026-08-05T23:30:52-07:00",
+      "label": "Productivity Coaching | DoneThat — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Productivity Coaching | DoneThat — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:30:53-07:00",
+      "end": "2026-08-05T23:31:35-07:00",
+      "label": "Should I Vibe It? Automation Payoff Calculator — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Should I Vibe It? Automation Payoff Calculator — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:31:36-07:00",
+      "end": "2026-08-05T23:32:34-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:32:44-07:00",
+      "end": "2026-08-05T23:33:00-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:33:01-07:00",
+      "end": "2026-08-05T23:33:17-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:33:27-07:00",
+      "end": "2026-08-05T23:33:39-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:33:49-07:00",
+      "end": "2026-08-05T23:34:22-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:34:23-07:00",
+      "end": "2026-08-05T23:34:38-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:34:39-07:00",
+      "end": "2026-08-05T23:34:48-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:34:51-07:00",
+      "end": "2026-08-05T23:34:57-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:34:58-07:00",
+      "end": "2026-08-05T23:35:03-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:35:04-07:00",
+      "end": "2026-08-05T23:35:11-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:35:17-07:00",
+      "end": "2026-08-05T23:35:23-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:35:25-07:00",
+      "end": "2026-08-05T23:35:30-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:35:32-07:00",
+      "end": "2026-08-05T23:36:16-07:00",
+      "label": "DoneThat | Double your productivity — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "DoneThat | Double your productivity — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:36:25-07:00",
+      "end": "2026-08-05T23:36:48-07:00",
+      "label": "All | Search powered by Algolia — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "All | Search powered by Algolia — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:37:21-07:00",
+      "end": "2026-08-05T23:37:33-07:00",
+      "label": "Ask HN: Is automatic time tracking a solved problem? | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Ask HN: Is automatic time tracking a solved problem? | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:37:34-07:00",
+      "end": "2026-08-05T23:37:43-07:00",
+      "label": "ai time tracker screen hacker news - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracker screen hacker news - Google Search — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:37:44-07:00",
+      "end": "2026-08-05T23:37:55-07:00",
+      "label": "you need AI to tell the time? | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "you need AI to tell the time? | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:38:06-07:00",
+      "end": "2026-08-05T23:38:39-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:38:51-07:00",
+      "end": "2026-08-05T23:39:02-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:39:19-07:00",
+      "end": "2026-08-05T23:40:37-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:40:47-07:00",
+      "end": "2026-08-05T23:41:04-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:41:06-07:00",
+      "end": "2026-08-05T23:41:23-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:41:24-07:00",
+      "end": "2026-08-05T23:41:36-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:41:37-07:00",
+      "end": "2026-08-05T23:41:43-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:41:56-07:00",
+      "end": "2026-08-05T23:42:13-07:00",
+      "label": "Google Calendar - August 2026 — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Google Calendar - August 2026 — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:42:14-07:00",
+      "end": "2026-08-05T23:42:21-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:42:22-07:00",
+      "end": "2026-08-05T23:42:51-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:42:57-07:00",
+      "end": "2026-08-05T23:46:35-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 14,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:46:39-07:00",
+      "end": "2026-08-05T23:46:51-07:00",
+      "label": "✳ Claude Code",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude Code"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:47:01-07:00",
+      "end": "2026-08-05T23:47:27-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:47:37-07:00",
+      "end": "2026-08-05T23:47:58-07:00",
+      "label": "All | Search powered by Algolia — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "All | Search powered by Algolia — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:47:59-07:00",
+      "end": "2026-08-05T23:48:20-07:00",
+      "label": "Commodification of Intelligence: Good, Bad, and Ugly Circular AI Deals | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Commodification of Intelligence: Good, Bad, and Ugly Circular AI Deals | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:48:21-07:00",
+      "end": "2026-08-05T23:48:31-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:48:36-07:00",
+      "end": "2026-08-05T23:49:27-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:49:31-07:00",
+      "end": "2026-08-05T23:49:41-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:50:23-07:00",
+      "end": "2026-08-05T23:53:15-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 6,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:53:16-07:00",
+      "end": "2026-08-05T23:53:25-07:00",
+      "label": "Commodification of Intelligence: Good, Bad, and Ugly Circular AI Deals | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Commodification of Intelligence: Good, Bad, and Ugly Circular AI Deals | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:53:26-07:00",
+      "end": "2026-08-05T23:53:50-07:00",
+      "label": "All | Search powered by Algolia — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "All | Search powered by Algolia — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:53:51-07:00",
+      "end": "2026-08-05T23:54:07-07:00",
+      "label": "Show Me • Vök — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show Me • Vök — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:54:10-07:00",
+      "end": "2026-08-05T23:54:39-07:00",
+      "label": "✳ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Fix block deletion and time editing issues"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:54:44-07:00",
+      "end": "2026-08-05T23:55:00-07:00",
+      "label": "Feel • MOTHERMARY, HERO — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Feel • MOTHERMARY, HERO — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:55:25-07:00",
+      "end": "2026-08-05T23:55:34-07:00",
+      "label": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:55:58-07:00",
+      "end": "2026-08-05T23:56:03-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:56:08-07:00",
+      "end": "2026-08-05T23:56:17-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:56:45-07:00",
+      "end": "2026-08-05T23:56:50-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:57:02-07:00",
+      "end": "2026-08-05T23:57:10-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:57:17-07:00",
+      "end": "2026-08-05T23:57:31-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:57:41-07:00",
+      "end": "2026-08-05T23:57:49-07:00",
+      "label": "Basics of Assembler.doc  -  Compatibility Mode - Word",
+      "app": "WINWORD.EXE",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": "Basics of Assembler.doc  -  Compatibility Mode - Word"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:57:51-07:00",
+      "end": "2026-08-05T23:58:04-07:00",
+      "label": "ENGR 323 Structural Analysis Course Syllabus.docx - Word",
+      "app": "WINWORD.EXE",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": "ENGR 323 Structural Analysis Course Syllabus.docx - Word"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:58:05-07:00",
+      "end": "2026-08-05T23:58:14-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:58:17-07:00",
+      "end": "2026-08-05T23:58:23-07:00",
+      "label": "ENGR 323 Structural Analysis Course Syllabus.docx - Word",
+      "app": "WINWORD.EXE",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": "ENGR 323 Structural Analysis Course Syllabus.docx - Word"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:58:37-07:00",
+      "end": "2026-08-05T23:58:44-07:00",
+      "label": "chief-architect-current-reference-manual.pdf - [Reference Manual - Chief Architect X17] - SumatraPDF",
+      "app": "SumatraPDF.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "SumatraPDF.exe",
+        "title": "chief-architect-current-reference-manual.pdf - [Reference Manual - Chief Architect X17] - SumatraPDF"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:58:45-07:00",
+      "end": "2026-08-05T23:59:07-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:59:08-07:00",
+      "end": "2026-08-05T23:59:20-07:00",
+      "label": "✳ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Fix block deletion and time editing issues"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:59:21-07:00",
+      "end": "2026-08-05T23:59:26-07:00",
+      "label": "chief-architect-current-reference-manual.pdf - [Reference Manual - Chief Architect X17] - SumatraPDF",
+      "app": "SumatraPDF.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "SumatraPDF.exe",
+        "title": "chief-architect-current-reference-manual.pdf - [Reference Manual - Chief Architect X17] - SumatraPDF"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:59:27-07:00",
+      "end": "2026-08-06T00:00:00-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
     }
   ],
   "events": [
@@ -3160,7 +4018,7 @@
       "source": "activitywatch",
       "kind": "presence",
       "start": "2026-08-05T22:23:12-07:00",
-      "end": "2026-08-05T23:25:08-07:00",
+      "end": "2026-08-06T00:00:00-07:00",
       "title": "at the machine",
       "app": "",
       "data": {
@@ -6274,6 +7132,2021 @@
         "title": "TimeTracker — Mozilla Firefox"
       },
       "ref": "2184"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:25:01-07:00",
+      "end": "2026-08-05T23:25:07-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2191"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:25:10-07:00",
+      "end": "2026-08-05T23:25:11-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2194"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:25:12-07:00",
+      "end": "2026-08-05T23:25:44-07:00",
+      "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2195"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:25:45-07:00",
+      "end": "2026-08-05T23:25:48-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2196"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:25:52-07:00",
+      "end": "2026-08-05T23:28:37-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2200"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:28:40-07:00",
+      "end": "2026-08-05T23:29:01-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2202"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:29:07-07:00",
+      "end": "2026-08-05T23:29:26-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2208"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:29:27-07:00",
+      "end": "2026-08-05T23:29:29-07:00",
+      "title": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      },
+      "ref": "2209"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:29:39-07:00",
+      "end": "2026-08-05T23:29:40-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2219"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:29:42-07:00",
+      "end": "2026-08-05T23:29:44-07:00",
+      "title": "ai time tracking software hacker news - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracking software hacker news - Google Search — Mozilla Firefox"
+      },
+      "ref": "2221"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:29:45-07:00",
+      "end": "2026-08-05T23:29:50-07:00",
+      "title": "Show HN: AI watched my screen for a year. Weather beat sleep | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: AI watched my screen for a year. Weather beat sleep | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2222"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:29:51-07:00",
+      "end": "2026-08-05T23:30:04-07:00",
+      "title": "AI Tracked My Screen for a Year: Here’s the Productivity Data — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "AI Tracked My Screen for a Year: Here’s the Productivity Data — Mozilla Firefox"
+      },
+      "ref": "2223"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:30:05-07:00",
+      "end": "2026-08-05T23:30:12-07:00",
+      "title": "DoneThat | Double your productivity — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "DoneThat | Double your productivity — Mozilla Firefox"
+      },
+      "ref": "2224"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:30:13-07:00",
+      "end": "2026-08-05T23:30:43-07:00",
+      "title": "Productivity Coaching | DoneThat — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Productivity Coaching | DoneThat — Mozilla Firefox"
+      },
+      "ref": "2225"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:30:46-07:00",
+      "end": "2026-08-05T23:30:52-07:00",
+      "title": "Productivity Coaching | DoneThat — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Productivity Coaching | DoneThat — Mozilla Firefox"
+      },
+      "ref": "2228"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:30:53-07:00",
+      "end": "2026-08-05T23:31:29-07:00",
+      "title": "Should I Vibe It? Automation Payoff Calculator — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Should I Vibe It? Automation Payoff Calculator — Mozilla Firefox"
+      },
+      "ref": "2229"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:31:34-07:00",
+      "end": "2026-08-05T23:31:35-07:00",
+      "title": "Should I Vibe It? Automation Payoff Calculator — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Should I Vibe It? Automation Payoff Calculator — Mozilla Firefox"
+      },
+      "ref": "2234"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:31:36-07:00",
+      "end": "2026-08-05T23:32:34-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2235"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:32:41-07:00",
+      "end": "2026-08-05T23:32:43-07:00",
+      "title": "days",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "days"
+      },
+      "ref": "2242"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:32:44-07:00",
+      "end": "2026-08-05T23:33:00-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++"
+      },
+      "ref": "2243"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:33:01-07:00",
+      "end": "2026-08-05T23:33:17-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2244"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:33:18-07:00",
+      "end": "2026-08-05T23:33:22-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2245"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:33:23-07:00",
+      "end": "2026-08-05T23:33:26-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++"
+      },
+      "ref": "2246"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:33:27-07:00",
+      "end": "2026-08-05T23:33:39-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2247"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:33:40-07:00",
+      "end": "2026-08-05T23:33:43-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2248"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:33:44-07:00",
+      "end": "2026-08-05T23:33:45-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2249"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:33:46-07:00",
+      "end": "2026-08-05T23:33:48-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2250"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:33:49-07:00",
+      "end": "2026-08-05T23:34:22-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2251"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:34:23-07:00",
+      "end": "2026-08-05T23:34:38-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++"
+      },
+      "ref": "2252"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:34:39-07:00",
+      "end": "2026-08-05T23:34:48-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2253"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:34:49-07:00",
+      "end": "2026-08-05T23:34:50-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++"
+      },
+      "ref": "2254"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:34:51-07:00",
+      "end": "2026-08-05T23:34:57-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2255"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:34:58-07:00",
+      "end": "2026-08-05T23:35:03-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++"
+      },
+      "ref": "2256"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:35:04-07:00",
+      "end": "2026-08-05T23:35:11-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2257"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:35:14-07:00",
+      "end": "2026-08-05T23:35:15-07:00",
+      "title": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      },
+      "ref": "2259"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:35:17-07:00",
+      "end": "2026-08-05T23:35:23-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2261"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:35:25-07:00",
+      "end": "2026-08-05T23:35:30-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2263"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:35:32-07:00",
+      "end": "2026-08-05T23:36:16-07:00",
+      "title": "DoneThat | Double your productivity — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "DoneThat | Double your productivity — Mozilla Firefox"
+      },
+      "ref": "2265"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:36:17-07:00",
+      "end": "2026-08-05T23:36:19-07:00",
+      "title": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      },
+      "ref": "2266"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:36:20-07:00",
+      "end": "2026-08-05T23:36:23-07:00",
+      "title": "donethat hackernews - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "donethat hackernews - Google Search — Mozilla Firefox"
+      },
+      "ref": "2267"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:36:25-07:00",
+      "end": "2026-08-05T23:36:48-07:00",
+      "title": "All | Search powered by Algolia — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "All | Search powered by Algolia — Mozilla Firefox"
+      },
+      "ref": "2269"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:36:49-07:00",
+      "end": "2026-08-05T23:36:50-07:00",
+      "title": "ai time tracker screen hackernews - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracker screen hackernews - Google Search — Mozilla Firefox"
+      },
+      "ref": "2270"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:36:51-07:00",
+      "end": "2026-08-05T23:36:55-07:00",
+      "title": "Still an AI time tracker that watches your screen. Currently experimenting with ... | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Still an AI time tracker that watches your screen. Currently experimenting with ... | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2271"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:36:56-07:00",
+      "end": "2026-08-05T23:36:58-07:00",
+      "title": "ai time tracker screen hackernews - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracker screen hackernews - Google Search — Mozilla Firefox"
+      },
+      "ref": "2272"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:36:59-07:00",
+      "end": "2026-08-05T23:37:00-07:00",
+      "title": "TIME Is Serving AI Bots a Different Website, with Ads Built In | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TIME Is Serving AI Bots a Different Website, with Ads Built In | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2273"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:01-07:00",
+      "end": "2026-08-05T23:37:02-07:00",
+      "title": "ai time tracker screen hackernews - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracker screen hackernews - Google Search — Mozilla Firefox"
+      },
+      "ref": "2274"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:04-07:00",
+      "end": "2026-08-05T23:37:07-07:00",
+      "title": "Show HN: I quit my job and made an automatic time tracker | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: I quit my job and made an automatic time tracker | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2276"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:08-07:00",
+      "end": "2026-08-05T23:37:09-07:00",
+      "title": "ai time tracker screen hackernews - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracker screen hackernews - Google Search — Mozilla Firefox"
+      },
+      "ref": "2277"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:10-07:00",
+      "end": "2026-08-05T23:37:14-07:00",
+      "title": "ai time tracker screen hacker news - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracker screen hacker news - Google Search — Mozilla Firefox"
+      },
+      "ref": "2278"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:15-07:00",
+      "end": "2026-08-05T23:37:17-07:00",
+      "title": "Show HN: Memory AI – Fully Automatic Time Tracking Powered by Deep Learning | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Memory AI – Fully Automatic Time Tracking Powered by Deep Learning | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2279"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:18-07:00",
+      "end": "2026-08-05T23:37:20-07:00",
+      "title": "ai time tracker screen hacker news - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracker screen hacker news - Google Search — Mozilla Firefox"
+      },
+      "ref": "2280"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:21-07:00",
+      "end": "2026-08-05T23:37:33-07:00",
+      "title": "Ask HN: Is automatic time tracking a solved problem? | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Ask HN: Is automatic time tracking a solved problem? | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2281"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:34-07:00",
+      "end": "2026-08-05T23:37:43-07:00",
+      "title": "ai time tracker screen hacker news - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracker screen hacker news - Google Search — Mozilla Firefox"
+      },
+      "ref": "2282"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:44-07:00",
+      "end": "2026-08-05T23:37:47-07:00",
+      "title": "you need AI to tell the time? | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "you need AI to tell the time? | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2283"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:54-07:00",
+      "end": "2026-08-05T23:37:55-07:00",
+      "title": "you need AI to tell the time? | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "you need AI to tell the time? | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2290"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:37:56-07:00",
+      "end": "2026-08-05T23:37:58-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2291"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:38:00-07:00",
+      "end": "2026-08-05T23:38:01-07:00",
+      "title": "⠂ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Run daily skill and regenerate log"
+      },
+      "ref": "2293"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:38:06-07:00",
+      "end": "2026-08-05T23:38:15-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2298"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:38:18-07:00",
+      "end": "2026-08-05T23:38:39-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2301"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:38:48-07:00",
+      "end": "2026-08-05T23:38:49-07:00",
+      "title": "⠂ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Run daily skill and regenerate log"
+      },
+      "ref": "2310"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:38:51-07:00",
+      "end": "2026-08-05T23:39:02-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2312"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:39:09-07:00",
+      "end": "2026-08-05T23:39:10-07:00",
+      "title": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      },
+      "ref": "2319"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:39:13-07:00",
+      "end": "2026-08-05T23:39:15-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2322"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:39:16-07:00",
+      "end": "2026-08-05T23:39:18-07:00",
+      "title": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      },
+      "ref": "2323"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:39:19-07:00",
+      "end": "2026-08-05T23:40:37-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2324"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:40:47-07:00",
+      "end": "2026-08-05T23:41:04-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2334"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:41:06-07:00",
+      "end": "2026-08-05T23:41:23-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2336"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:41:24-07:00",
+      "end": "2026-08-05T23:41:36-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2337"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:41:37-07:00",
+      "end": "2026-08-05T23:41:43-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2338"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:41:44-07:00",
+      "end": "2026-08-05T23:41:45-07:00",
+      "title": "Show Me • Vök — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show Me • Vök — Mozilla Firefox"
+      },
+      "ref": "2339"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:41:47-07:00",
+      "end": "2026-08-05T23:41:48-07:00",
+      "title": "Show HN: Time-tracker that helps me with context switches and documentation | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Time-tracker that helps me with context switches and documentation | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2341"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:41:49-07:00",
+      "end": "2026-08-05T23:41:54-07:00",
+      "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox"
+      },
+      "ref": "2342"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:41:56-07:00",
+      "end": "2026-08-05T23:42:13-07:00",
+      "title": "Google Calendar - August 2026 — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Google Calendar - August 2026 — Mozilla Firefox"
+      },
+      "ref": "2344"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:42:14-07:00",
+      "end": "2026-08-05T23:42:21-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2345"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:42:22-07:00",
+      "end": "2026-08-05T23:42:51-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2346"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:42:57-07:00",
+      "end": "2026-08-05T23:43:07-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2352"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:43:12-07:00",
+      "end": "2026-08-05T23:43:17-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2357"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:43:23-07:00",
+      "end": "2026-08-05T23:43:25-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2363"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:43:27-07:00",
+      "end": "2026-08-05T23:43:28-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2365"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:43:30-07:00",
+      "end": "2026-08-05T23:43:33-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2367"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:43:35-07:00",
+      "end": "2026-08-05T23:43:39-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2369"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:43:42-07:00",
+      "end": "2026-08-05T23:43:43-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2372"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:43:49-07:00",
+      "end": "2026-08-05T23:43:50-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2378"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:43:53-07:00",
+      "end": "2026-08-05T23:44:50-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2381"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:44:53-07:00",
+      "end": "2026-08-05T23:44:58-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2384"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:45:03-07:00",
+      "end": "2026-08-05T23:45:32-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2389"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:45:44-07:00",
+      "end": "2026-08-05T23:46:07-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2401"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:46:10-07:00",
+      "end": "2026-08-05T23:46:23-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2404"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:46:31-07:00",
+      "end": "2026-08-05T23:46:35-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2412"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:46:36-07:00",
+      "end": "2026-08-05T23:46:38-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2413"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:46:39-07:00",
+      "end": "2026-08-05T23:46:51-07:00",
+      "title": "✳ Claude Code",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude Code"
+      },
+      "ref": "2414"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:46:52-07:00",
+      "end": "2026-08-05T23:46:53-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2415"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:46:55-07:00",
+      "end": "2026-08-05T23:46:57-07:00",
+      "title": "⠐ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Fix block deletion and time editing issues"
+      },
+      "ref": "2417"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:47:01-07:00",
+      "end": "2026-08-05T23:47:04-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2421"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:47:07-07:00",
+      "end": "2026-08-05T23:47:27-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2424"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:47:34-07:00",
+      "end": "2026-08-05T23:47:35-07:00",
+      "title": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      },
+      "ref": "2431"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:47:37-07:00",
+      "end": "2026-08-05T23:47:58-07:00",
+      "title": "All | Search powered by Algolia — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "All | Search powered by Algolia — Mozilla Firefox"
+      },
+      "ref": "2433"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:47:59-07:00",
+      "end": "2026-08-05T23:48:15-07:00",
+      "title": "Commodification of Intelligence: Good, Bad, and Ugly Circular AI Deals | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Commodification of Intelligence: Good, Bad, and Ugly Circular AI Deals | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2434"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:48:19-07:00",
+      "end": "2026-08-05T23:48:20-07:00",
+      "title": "Commodification of Intelligence: Good, Bad, and Ugly Circular AI Deals | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Commodification of Intelligence: Good, Bad, and Ugly Circular AI Deals | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2438"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:48:21-07:00",
+      "end": "2026-08-05T23:48:31-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2439"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:48:34-07:00",
+      "end": "2026-08-05T23:48:35-07:00",
+      "title": "⠂ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Fix block deletion and time editing issues"
+      },
+      "ref": "2442"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:48:36-07:00",
+      "end": "2026-08-05T23:48:43-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2443"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:48:46-07:00",
+      "end": "2026-08-05T23:49:27-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2446"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:49:28-07:00",
+      "end": "2026-08-05T23:49:30-07:00",
+      "title": "✳ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Fix block deletion and time editing issues"
+      },
+      "ref": "2447"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:49:31-07:00",
+      "end": "2026-08-05T23:49:41-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2448"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:49:42-07:00",
+      "end": "2026-08-05T23:49:44-07:00",
+      "title": "✳ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Fix block deletion and time editing issues"
+      },
+      "ref": "2449"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:49:48-07:00",
+      "end": "2026-08-05T23:49:49-07:00",
+      "title": "⠐ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Fix block deletion and time editing issues"
+      },
+      "ref": "2453"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:50:05-07:00",
+      "end": "2026-08-05T23:50:06-07:00",
+      "title": "⠂ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Fix block deletion and time editing issues"
+      },
+      "ref": "2468"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:50:23-07:00",
+      "end": "2026-08-05T23:50:26-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2485"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:50:33-07:00",
+      "end": "2026-08-05T23:50:38-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2492"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:50:43-07:00",
+      "end": "2026-08-05T23:50:46-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2496"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:50:50-07:00",
+      "end": "2026-08-05T23:50:57-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2500"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:50:59-07:00",
+      "end": "2026-08-05T23:51:09-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2502"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:51:11-07:00",
+      "end": "2026-08-05T23:53:15-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2504"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:53:16-07:00",
+      "end": "2026-08-05T23:53:25-07:00",
+      "title": "Commodification of Intelligence: Good, Bad, and Ugly Circular AI Deals | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Commodification of Intelligence: Good, Bad, and Ugly Circular AI Deals | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2505"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:53:26-07:00",
+      "end": "2026-08-05T23:53:50-07:00",
+      "title": "All | Search powered by Algolia — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "All | Search powered by Algolia — Mozilla Firefox"
+      },
+      "ref": "2506"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:53:51-07:00",
+      "end": "2026-08-05T23:54:07-07:00",
+      "title": "Show Me • Vök — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show Me • Vök — Mozilla Firefox"
+      },
+      "ref": "2507"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:54:08-07:00",
+      "end": "2026-08-05T23:54:09-07:00",
+      "title": "Us • DustBowlChampion — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Us • DustBowlChampion — Mozilla Firefox"
+      },
+      "ref": "2508"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:54:10-07:00",
+      "end": "2026-08-05T23:54:12-07:00",
+      "title": "✳ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Fix block deletion and time editing issues"
+      },
+      "ref": "2509"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:54:15-07:00",
+      "end": "2026-08-05T23:54:39-07:00",
+      "title": "✳ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Fix block deletion and time editing issues"
+      },
+      "ref": "2512"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:54:41-07:00",
+      "end": "2026-08-05T23:54:43-07:00",
+      "title": "Show Me • Vök — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show Me • Vök — Mozilla Firefox"
+      },
+      "ref": "2514"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:54:44-07:00",
+      "end": "2026-08-05T23:55:00-07:00",
+      "title": "Feel • MOTHERMARY, HERO — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Feel • MOTHERMARY, HERO — Mozilla Firefox"
+      },
+      "ref": "2515"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:55:18-07:00",
+      "end": "2026-08-05T23:55:19-07:00",
+      "title": "⠂ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Fix block deletion and time editing issues"
+      },
+      "ref": "2532"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:55:25-07:00",
+      "end": "2026-08-05T23:55:34-07:00",
+      "title": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      },
+      "ref": "2538"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:55:38-07:00",
+      "end": "2026-08-05T23:55:39-07:00",
+      "title": "⠐ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Fix block deletion and time editing issues"
+      },
+      "ref": "2542"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:55:55-07:00",
+      "end": "2026-08-05T23:55:56-07:00",
+      "title": "⠂ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Fix block deletion and time editing issues"
+      },
+      "ref": "2557"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:55:58-07:00",
+      "end": "2026-08-05T23:56:03-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\data\\days\\2026-08-05.json - Notepad++"
+      },
+      "ref": "2559"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:56:04-07:00",
+      "end": "2026-08-05T23:56:06-07:00",
+      "title": "",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": ""
+      },
+      "ref": "2560"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:56:08-07:00",
+      "end": "2026-08-05T23:56:17-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++"
+      },
+      "ref": "2562"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:56:36-07:00",
+      "end": "2026-08-05T23:56:37-07:00",
+      "title": "⠐ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Fix block deletion and time editing issues"
+      },
+      "ref": "2580"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:56:43-07:00",
+      "end": "2026-08-05T23:56:44-07:00",
+      "title": "Reload",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "Reload"
+      },
+      "ref": "2586"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:56:45-07:00",
+      "end": "2026-08-05T23:56:50-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++"
+      },
+      "ref": "2587"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:56:51-07:00",
+      "end": "2026-08-05T23:56:52-07:00",
+      "title": "Search",
+      "app": "SearchApp.exe",
+      "data": {
+        "app": "SearchApp.exe",
+        "title": "Search"
+      },
+      "ref": "2588"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:56:55-07:00",
+      "end": "2026-08-05T23:56:58-07:00",
+      "title": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      },
+      "ref": "2591"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:57:00-07:00",
+      "end": "2026-08-05T23:57:01-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2592"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:57:02-07:00",
+      "end": "2026-08-05T23:57:10-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "2593"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:57:11-07:00",
+      "end": "2026-08-05T23:57:12-07:00",
+      "title": "Word",
+      "app": "WINWORD.EXE",
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": "Word"
+      },
+      "ref": "2594"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:57:13-07:00",
+      "end": "2026-08-05T23:57:16-07:00",
+      "title": "Basics of Assembler.doc  -  Compatibility Mode - Word",
+      "app": "WINWORD.EXE",
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": "Basics of Assembler.doc  -  Compatibility Mode - Word"
+      },
+      "ref": "2595"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:57:17-07:00",
+      "end": "2026-08-05T23:57:31-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "2596"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:57:32-07:00",
+      "end": "2026-08-05T23:57:36-07:00",
+      "title": "Basics of Assembler.doc  -  Compatibility Mode - Word",
+      "app": "WINWORD.EXE",
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": "Basics of Assembler.doc  -  Compatibility Mode - Word"
+      },
+      "ref": "2597"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:57:37-07:00",
+      "end": "2026-08-05T23:57:40-07:00",
+      "title": "",
+      "app": "WINWORD.EXE",
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": ""
+      },
+      "ref": "2598"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:57:41-07:00",
+      "end": "2026-08-05T23:57:44-07:00",
+      "title": "Basics of Assembler.doc  -  Compatibility Mode - Word",
+      "app": "WINWORD.EXE",
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": "Basics of Assembler.doc  -  Compatibility Mode - Word"
+      },
+      "ref": "2599"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:57:47-07:00",
+      "end": "2026-08-05T23:57:49-07:00",
+      "title": "Basics of Assembler.doc  -  Compatibility Mode - Word",
+      "app": "WINWORD.EXE",
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": "Basics of Assembler.doc  -  Compatibility Mode - Word"
+      },
+      "ref": "2602"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:57:51-07:00",
+      "end": "2026-08-05T23:58:04-07:00",
+      "title": "ENGR 323 Structural Analysis Course Syllabus.docx - Word",
+      "app": "WINWORD.EXE",
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": "ENGR 323 Structural Analysis Course Syllabus.docx - Word"
+      },
+      "ref": "2604"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:58:05-07:00",
+      "end": "2026-08-05T23:58:14-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "2605"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:58:15-07:00",
+      "end": "2026-08-05T23:58:16-07:00",
+      "title": "",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": ""
+      },
+      "ref": "2606"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:58:17-07:00",
+      "end": "2026-08-05T23:58:23-07:00",
+      "title": "ENGR 323 Structural Analysis Course Syllabus.docx - Word",
+      "app": "WINWORD.EXE",
+      "data": {
+        "app": "WINWORD.EXE",
+        "title": "ENGR 323 Structural Analysis Course Syllabus.docx - Word"
+      },
+      "ref": "2607"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:58:24-07:00",
+      "end": "2026-08-05T23:58:25-07:00",
+      "title": "Search",
+      "app": "SearchApp.exe",
+      "data": {
+        "app": "SearchApp.exe",
+        "title": "Search"
+      },
+      "ref": "2608"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:58:26-07:00",
+      "end": "2026-08-05T23:58:31-07:00",
+      "title": "SumatraPDF",
+      "app": "SumatraPDF.exe",
+      "data": {
+        "app": "SumatraPDF.exe",
+        "title": "SumatraPDF"
+      },
+      "ref": "2609"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:58:32-07:00",
+      "end": "2026-08-05T23:58:36-07:00",
+      "title": "Open",
+      "app": "SumatraPDF.exe",
+      "data": {
+        "app": "SumatraPDF.exe",
+        "title": "Open"
+      },
+      "ref": "2610"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:58:37-07:00",
+      "end": "2026-08-05T23:58:44-07:00",
+      "title": "chief-architect-current-reference-manual.pdf - [Reference Manual - Chief Architect X17] - SumatraPDF",
+      "app": "SumatraPDF.exe",
+      "data": {
+        "app": "SumatraPDF.exe",
+        "title": "chief-architect-current-reference-manual.pdf - [Reference Manual - Chief Architect X17] - SumatraPDF"
+      },
+      "ref": "2611"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:58:45-07:00",
+      "end": "2026-08-05T23:59:07-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "2612"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:59:08-07:00",
+      "end": "2026-08-05T23:59:20-07:00",
+      "title": "✳ Fix block deletion and time editing issues",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Fix block deletion and time editing issues"
+      },
+      "ref": "2613"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:59:21-07:00",
+      "end": "2026-08-05T23:59:26-07:00",
+      "title": "chief-architect-current-reference-manual.pdf - [Reference Manual - Chief Architect X17] - SumatraPDF",
+      "app": "SumatraPDF.exe",
+      "data": {
+        "app": "SumatraPDF.exe",
+        "title": "chief-architect-current-reference-manual.pdf - [Reference Manual - Chief Architect X17] - SumatraPDF"
+      },
+      "ref": "2614"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:59:27-07:00",
+      "end": "2026-08-06T00:00:00-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "2615"
     }
   ],
   "notes": [

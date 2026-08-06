@@ -1,11 +1,15 @@
+/* Light only, on purpose: four steps of grey, page darkest and panels lightest,
+   so surfaces stack without needing borders to carry the whole separation. */
 :root {
-  --bg: #f6f7f9;
-  --panel: #ffffff;
+  --bg: #eceef1;        /* page: light grey */
+  --sunken: #f2f3f6;    /* wells, tracks, bar troughs: slightly darker than panel */
+  --panel: #fbfbfc;     /* cards, topbar: almost white */
+  --panel-hi: #ffffff;  /* raised surfaces: tooltip, editor */
   --ink: #16181d;
   --ink-2: #5a6270;
   --ink-3: #8b93a1;
-  --line: #e3e6ec;
-  --line-2: #eef0f4;
+  --line: #dcdfe6;
+  --line-2: #e8eaef;
   --accent: #2563eb;
   --danger: #dc2626;
   --radius: 10px;
@@ -13,19 +17,9 @@
   --hour-h: 78px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0f1116;
-    --panel: #171a21;
-    --ink: #e7e9ee;
-    --ink-2: #a2abbb;
-    --ink-3: #77808f;
-    --line: #262b35;
-    --line-2: #1e222a;
-    --accent: #5b8cff;
-    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.3);
-  }
-}
+/* Ask the UA for light form controls and scrollbars too, so a user in dark mode
+   does not get a black date picker inside a white panel. */
+:root { color-scheme: light; }
 
 * { box-sizing: border-box; }
 
@@ -55,7 +49,7 @@ button, select, input, textarea {
 button { cursor: pointer; border-radius: 7px; border: 1px solid transparent; }
 
 button.ghost {
-  background: var(--panel);
+  background: var(--panel-hi);
   border-color: var(--line);
   padding: 6px 11px;
 }
@@ -70,7 +64,7 @@ button.primary {
 button.primary:hover { filter: brightness(1.07); }
 
 input[type=date], input[type=time], select, textarea {
-  background: var(--panel);
+  background: var(--panel-hi);
   border: 1px solid var(--line);
   border-radius: 7px;
   padding: 6px 8px;
@@ -112,7 +106,7 @@ textarea { width: 100%; resize: vertical; font-family: inherit; }
 .topbar-right { margin-left: auto; }
 .datenav { display: flex; align-items: center; gap: 6px; }
 .datenav button {
-  background: var(--panel);
+  background: var(--panel-hi);
   border: 1px solid var(--line);
   width: 30px; height: 30px;
   font-size: 17px; line-height: 1;
@@ -132,12 +126,8 @@ textarea { width: 100%; resize: vertical; font-family: inherit; }
   font-size: 11px; text-transform: uppercase; letter-spacing: .05em;
 }
 .banner .banner-notes { opacity: .8; }
-.banner.warn   { background: #fef6e7; color: #7a4c00; }
-.banner.info   { background: #eaf1fe; color: #1a3f8f; }
-@media (prefers-color-scheme: dark) {
-  .banner.warn { background: #2e2410; color: #f0c674; }
-  .banner.info { background: #16233f; color: #a8c4ff; }
-}
+.banner.warn   { background: #fdf5e6; color: #7a4c00; }
+.banner.info   { background: #edf2fd; color: #1a3f8f; }
 
 /* ---------------- layout ---------------- */
 
@@ -213,11 +203,13 @@ main { padding: 18px 20px 60px; max-width: 1500px; margin: 0 auto; }
 .tl-tick.at-start { transform: translateX(0); }
 .tl-tick.at-end   { transform: translateX(-100%); }
 
+/* Sunken relative to the panel, so an unallocated gap in the lane reads as a
+   hole in the day rather than as another block. */
 .tl-track {
   position: relative;
   border: 1px solid var(--line);
   border-radius: 9px;
-  background: var(--panel);
+  background: var(--sunken);
   overflow: hidden;
 }
 
@@ -225,17 +217,17 @@ main { padding: 18px 20px 60px; max-width: 1500px; margin: 0 auto; }
   position: absolute;
   top: 0; bottom: 0;
   width: 1px;
-  background: var(--line-2);
+  background: var(--line);
   pointer-events: none;
 }
-.tl-grid.workedge { background: var(--line); }
+.tl-grid.workedge { background: #ccd0d8; }
 
 .tl-offhours {
   position: absolute;
   top: 0; bottom: 0;
   background: repeating-linear-gradient(
-    45deg, var(--line-2) 0 5px, transparent 5px 10px);
-  opacity: .7;
+    45deg, #dfe2e9 0 5px, transparent 5px 10px);
+  opacity: .8;
   pointer-events: none;
 }
 
@@ -359,11 +351,7 @@ main { padding: 18px 20px 60px; max-width: 1500px; margin: 0 auto; }
 }
 .pill.ok   { background: #dcfce7; color: #14532d; }
 .pill.stub { background: #fef3c7; color: #78350f; }
-.pill.off  { background: var(--line-2); color: var(--ink-3); }
-@media (prefers-color-scheme: dark) {
-  .pill.ok   { background: #14361f; color: #86efac; }
-  .pill.stub { background: #3a2c0c; color: #fcd34d; }
-}
+.pill.off  { background: var(--sunken); color: var(--ink-3); }
 .src .txt { color: var(--ink-2); min-width: 0; }
 .src .txt b { color: var(--ink); font-weight: 570; }
 
@@ -443,7 +431,7 @@ table.matrix td.zero { color: var(--ink-3); }
   position: fixed;
   z-index: 90;
   max-width: 380px;
-  background: var(--panel);
+  background: var(--panel-hi);
   border: 1px solid var(--line);
   border-radius: 9px;
   box-shadow: 0 8px 30px rgba(16,24,40,.20);
@@ -473,14 +461,14 @@ table.matrix td.zero { color: var(--ink-3); }
 
 .scrim {
   position: fixed; inset: 0;
-  background: rgba(10,12,18,.34);
+  background: rgba(30,36,48,.24);
   z-index: 95;
 }
 .editor {
   position: fixed;
   top: 0; right: 0; bottom: 0;
   width: min(410px, 100vw);
-  background: var(--panel);
+  background: var(--panel-hi);
   border-left: 1px solid var(--line);
   z-index: 100;
   display: flex;
