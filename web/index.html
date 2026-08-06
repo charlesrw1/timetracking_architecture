@@ -43,6 +43,7 @@
             <h2 id="dayTitle">&nbsp;</h2>
           </div>
           <div class="panel-actions">
+            <button id="addBlockBtn" class="primary">Add block</button>
             <label class="colorby">
               Colour by
               <select id="colorBy">
@@ -97,20 +98,6 @@
           <div id="daySources" class="sources"></div>
         </div>
 
-        <div class="card" id="addCard">
-          <h3>Add a block</h3>
-          <div class="form-row">
-            <label>From <input type="time" id="newStart" value="09:00"></label>
-            <label>To <input type="time" id="newEnd" value="10:00"></label>
-          </div>
-          <div class="form-row">
-            <label>Category <select id="newCategory"></select></label>
-          </div>
-          <div class="form-row">
-            <label>Project <select id="newProject"></select></label>
-          </div>
-          <button id="addBlockBtn" class="primary">Add block</button>
-        </div>
       </aside>
     </div>
   </section>
@@ -189,7 +176,7 @@
     <div class="form-row">
       <label>Notes <textarea id="editNotes" rows="2" placeholder="What was this actually?"></textarea></label>
     </div>
-    <div class="form-row split-row">
+    <div class="form-row split-row" id="editSplitRow">
       <label>Split at <input type="time" id="editSplitAt"></label>
       <button id="editSplit" class="ghost">Split</button>
     </div>

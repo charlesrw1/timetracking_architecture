@@ -22,6 +22,7 @@ const state = {
   weekData: null,
   colorBy: "category",
   editing: null,      // block being edited
+  creating: false,    // same panel, adding a block instead
 };
 
 const $ = (id) => document.getElementById(id);
@@ -383,10 +384,45 @@ const hideTooltip = () => { $("tooltip").hidden = true; };
 
 /* --------------------------------------------------------------- editor */
 
-function openEditor(block) {
-  state.editing = block;
+/* The panel does double duty: adding a block is the same four fields as
+ * editing one, so create mode is the edit panel with the parts that need an
+ * existing block (split, delete, provenance) taken away. */
+function openCreator() {
+  state.editing = null;
+  state.creating = true;
   hideTooltip();
 
+  // Start where the day left off, which is usually where the missing time is.
+  const blocks = (state.dayData && state.dayData.blocks) || [];
+  const last = blocks[blocks.length - 1];
+  const startMin = last ? Math.min(minutesInto(last.end), 23 * 60) : 9 * 60;
+  const hhmm = (m) => `${pad(Math.floor(m / 60))}:${pad(Math.round(m) % 60)}`;
+
+  $("editTitle").textContent = "Add block";
+  $("editStart").value = hhmm(startMin);
+  $("editEnd").value = hhmm(Math.min(startMin + 60, 23 * 60 + 59));
+  $("editNotes").value = "";
+  fillSelect($("editCategory"), state.config.categories, "cad");
+  fillSelect($("editProject"), state.config.projects, "unassigned");
+
+  $("editSplitRow").hidden = true;
+  $("editDelete").hidden = true;
+  $("editProvenance").innerHTML = "";
+  $("editSave").textContent = "Add block";
+
+  $("editor").hidden = false;
+  $("scrim").hidden = false;
+  $("editStart").focus();
+}
+
+function openEditor(block) {
+  state.editing = block;
+  state.creating = false;
+  hideTooltip();
+
+  $("editSplitRow").hidden = false;
+  $("editDelete").hidden = false;
+  $("editSave").textContent = "Save changes";
   $("editTitle").textContent = block.title || "Edit block";
   $("editStart").value = clock(block.start);
   $("editEnd").value = clock(block.end);
@@ -409,21 +445,39 @@ function openEditor(block) {
 
 function closeEditor() {
   state.editing = null;
+  state.creating = false;
   $("editor").hidden = true;
   $("scrim").hidden = true;
 }
 
 async function saveEditor() {
-  const b = state.editing;
-  if (!b) return;
-
-  const ops = [];
   const newCat = $("editCategory").value;
   const newProj = $("editProject").value;
   const newNotes = $("editNotes").value;
   const newStart = $("editStart").value;
   const newEnd = $("editEnd").value;
 
+  if (timeToMinutes(newEnd) <= timeToMinutes(newStart)) {
+    alert("End time must be after start time.");
+    return;
+  }
+
+  if (state.creating) {
+    closeEditor();
+    await postOp({
+      op: "create",
+      start: isoAt(state.day, newStart), end: isoAt(state.day, newEnd),
+      category: newCat, project: newProj,
+      notes: newNotes,
+      reason: "added by hand in the dashboard",
+    });
+    return;
+  }
+
+  const b = state.editing;
+  if (!b) return;
+
+  const ops = [];
   if (newCat !== b.category) ops.push({ op: "set_category", block_id: b.id, category: newCat });
   if (newProj !== b.project) ops.push({ op: "set_project", block_id: b.id, project: newProj });
   if (newNotes !== (b.notes || "")) ops.push({ op: "set_notes", block_id: b.id, notes: newNotes });
@@ -651,9 +705,6 @@ async function boot() {
   $("projFrom").value = overview.first || state.day;
   $("projTo").value = overview.last || state.day;
 
-  fillSelect($("newCategory"), state.config.categories, "cad");
-  fillSelect($("newProject"), state.config.projects, "unassigned");
-
   // nav
   $("tabs").addEventListener("click", (e) => {
     if (e.target.dataset.view) switchView(e.target.dataset.view);
@@ -704,17 +755,7 @@ async function boot() {
     renderDay();
   });
 
-  $("addBlockBtn").addEventListener("click", () => {
-    const s = $("newStart").value, e = $("newEnd").value;
-    if (timeToMinutes(e) <= timeToMinutes(s)) { alert("End must be after start."); return; }
-    postOp({
-      op: "create",
-      start: isoAt(state.day, s), end: isoAt(state.day, e),
-      category: $("newCategory").value,
-      project: $("newProject").value,
-      reason: "added by hand in the dashboard",
-    });
-  });
+  $("addBlockBtn").addEventListener("click", openCreator);
 
   // editor
   $("editClose").addEventListener("click", closeEditor);

@@ -167,6 +167,8 @@ main { padding: 18px 20px 60px; max-width: 1500px; margin: 0 auto; }
   flex-wrap: wrap;
 }
 .panel-actions { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+/* sits in a row of ghost buttons, so it matches their height */
+.panel-actions .primary { padding: 6px 13px; }
 .subtle { color: var(--ink-2); margin: 3px 0 0; font-size: 13px; }
 .colorby { font-size: 12px; color: var(--ink-2); display: flex; align-items: center; gap: 5px; }
 .colorby select { padding: 5px 7px; }
