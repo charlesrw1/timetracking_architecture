@@ -277,7 +277,6 @@ def effective_day(resolved: ResolvedDay, overlay: dict[str, Any],
         origin=resolved.origin,
         backfill=resolved.backfill,
         sources=resolved.sources,
-        summary=resolved.summary,
         warnings=list(resolved.warnings),
     )
     for entry in result.stale:

@@ -56,7 +56,6 @@ def day_payload(day: date, cfg: Config, store: Store) -> dict[str, Any]:
         "origin": merged.origin,
         "backfill": merged.backfill,
         "resolved_at": resolved.resolved_at.isoformat(timespec="seconds"),
-        "summary": merged.summary,
         "warnings": merged.warnings,
         "sources": [s.to_dict() for s in merged.sources],
         "blocks": [b.to_dict() for b in merged.blocks],

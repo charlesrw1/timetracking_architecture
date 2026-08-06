@@ -2,17 +2,14 @@
   "schema": 1,
   "day": "2026-08-05",
   "timezone": "America/Los_Angeles",
-  "resolved_at": "2026-08-05T23:25:24-07:00",
+  "resolved_at": "2026-08-05T23:39:46-07:00",
   "origin": "agent",
   "backfill": false,
   "total_hours": 3.483,
-  "summary": "Two hours at the Palisades house early afternoon, taken from the calendar at the user's direction, then a late-evening stretch, 21:36-23:22, spent building this time tracker itself — ActivityWatch setup, config and skill editing, and Claude Code sessions. Nothing between 15:15 and 21:36 was observed: the AFK watcher was only installed that evening, so the working day is unmonitored rather than idle. The two Chief Architect sessions in the bundle are synthetic stub data and are deliberately not billed.",
   "warnings": [
-    "The whole day before 21:36 is unobserved — ActivityWatch was set up during the evening session, so there is no presence data for normal working hours, including the 13:15-15:15 Palisades block. If other real client work happened on 2026-08-05, it is missing from this day and must be added by hand.",
-    "Chief Architect reported two sessions on palisades_v1.plan (09:50-11:56 and 13:50-15:34). That adapter is a STUB producing synthetic data — CA runs on another machine. Those 3h50m are NOT in this estimate and must not be billed.",
-    "The 13:15-15:15 Palisades block rests on the calendar entry alone, at the user's instruction. The entry was created at 23:21 that night, after the fact, and there is no window, mail or presence data for that part of the day to corroborate it — the AFK watcher was not running yet. Categorised as 'site' rather than 'meeting' on the strength of the title naming the house; flip it if it was a call.",
-    "Gmail returned zero sent messages for the day. The query succeeded, so this is a real 'no sent mail', not a fetch failure.",
-    "Both blocks fall outside the configured 07:00-19:00 work day and will be flagged off-hours. That flag is correct — the work genuinely happened at night."
+    "Before 21:36 is unobserved — ActivityWatch was only installed that evening.",
+    "chiefarchitect is STUB: 3h50m synthetic on palisades_v1.plan, not billed.",
+    "13:15–15:15 Palisades rests on the calendar entry alone, entered after the fact."
   ],
   "sources": [
     {
@@ -85,7 +82,7 @@
         {
           "source": "gcal",
           "kind": "event",
-          "detail": "event palisades house, 13:15-15:15, accepted, no attendees",
+          "detail": "event palisades house, accepted, no attendees",
           "weight": 0.65,
           "duration_s": 7200.0,
           "event_count": 0,
@@ -93,8 +90,17 @@
         },
         {
           "source": "agent",
+          "kind": "investigation",
+          "detail": "event was created 23:21 that night, after the fact; user confirmed the time is real",
+          "weight": 0.7,
+          "duration_s": 0.0,
+          "event_count": 0,
+          "ref": ""
+        },
+        {
+          "source": "agent",
           "kind": "inference",
-          "detail": "Project from the event title; 'palisades' matches the Palisades Residence in the practice brief. Category 'site' chosen over 'meeting' — no Zoom/Meet/Teams evidence exists for the day and the title names the property.",
+          "detail": "read as a site visit, not a meeting: the title names the property and no meeting platform appears all day",
           "weight": 0.6,
           "duration_s": 0.0,
           "event_count": 0,
@@ -102,15 +108,14 @@
         },
         {
           "source": "agent",
-          "kind": "investigation",
-          "detail": "Checked the event's creation timestamp: created 2026-08-05 23:21 local, inside the evening dev session, i.e. entered after the fact. User confirmed the time is real and asked for it to be included.",
-          "weight": 0.7,
+          "kind": "inference",
+          "detail": "single-source — no presence, window or mail data covers this window either way",
+          "weight": 0.4,
           "duration_s": 0.0,
           "event_count": 0,
           "ref": ""
         }
       ],
-      "notes": "Palisades house, from the calendar entry, included at the user's direction. Single-source: no window activity, presence data or mail covers this window, because ActivityWatch was not installed until that evening — so the usual 'calendar event with no window trace = site visit' inference does not apply here, and absence of digital trace proves nothing either way. Held at 0.5 for that reason. Read as a site visit because the title names the house and no meeting platform appears anywhere in the day.",
       "origin": "agent",
       "flags": []
     },
@@ -128,7 +133,7 @@
         {
           "source": "activitywatch",
           "kind": "window",
-          "detail": "WindowsTerminal.exe - 'Set up ActivityWatch for time tracking MVP' (Claude Code session, 9 visits)",
+          "detail": "WindowsTerminal.exe - 'Set up ActivityWatch for time tracking MVP'",
           "weight": 0.9,
           "duration_s": 275.0,
           "event_count": 9,
@@ -137,7 +142,7 @@
         {
           "source": "activitywatch",
           "kind": "window",
-          "detail": "notepad++.exe - C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml",
+          "detail": "notepad++.exe - TimeTrackerMVP\\config\\config.toml",
           "weight": 0.9,
           "duration_s": 69.0,
           "event_count": 4,
@@ -146,7 +151,7 @@
         {
           "source": "activitywatch",
           "kind": "window",
-          "detail": "firefox.exe - ActivityWatch (local web UI)",
+          "detail": "firefox.exe - ActivityWatch local web UI",
           "weight": 0.7,
           "duration_s": 50.0,
           "event_count": 3,
@@ -155,7 +160,7 @@
         {
           "source": "activitywatch",
           "kind": "afk",
-          "detail": "presence run 21:36-22:06, 29m36s at the machine",
+          "detail": "presence 21:36-22:06, one run",
           "weight": 0.95,
           "duration_s": 1776.0,
           "event_count": 0,
@@ -164,14 +169,13 @@
         {
           "source": "agent",
           "kind": "inference",
-          "detail": "Terminal session titles name the task outright; the TimeTrackerMVP paths in the editor titles put it on the practice's own tooling, so project=internal per the brief's description of internal work.",
+          "detail": "30 switches across 16 titles kept as one block — one setup task, not sixteen",
           "weight": 0.8,
           "duration_s": 0.0,
           "event_count": 0,
           "ref": ""
         }
       ],
-      "notes": "Setting up ActivityWatch and the time tracker's own config. Kept as one block: the 30 switches across Notepad, Notepad++, Windows Terminal, config.toml and the ActivityWatch web UI are one person iterating on a single setup task, not 16 tasks. Explorer/editor/terminal churn belongs to the work it was used to reach. Practice infrastructure, so internal and not billable.",
       "origin": "agent",
       "flags": [
         "off_hours"
@@ -191,7 +195,7 @@
         {
           "source": "activitywatch",
           "kind": "window",
-          "detail": "WindowsTerminal.exe - 'Implement intelligent activity grouping with Agent MCP' (Claude Code session, 13 visits)",
+          "detail": "WindowsTerminal.exe - 'Implement intelligent activity grouping with Agent MCP'",
           "weight": 0.9,
           "duration_s": 526.0,
           "event_count": 13,
@@ -200,7 +204,7 @@
         {
           "source": "activitywatch",
           "kind": "window",
-          "detail": "notepad++.exe - C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md",
+          "detail": "notepad++.exe - .claude\\skills\\day\\SKILL.md",
           "weight": 0.9,
           "duration_s": 141.0,
           "event_count": 0,
@@ -209,7 +213,7 @@
         {
           "source": "activitywatch",
           "kind": "window",
-          "detail": "firefox.exe - TimeTracker (local dashboard, 9 visits) and ActivityWatch (4 visits)",
+          "detail": "firefox.exe - TimeTracker dashboard and ActivityWatch UI",
           "weight": 0.8,
           "duration_s": 416.0,
           "event_count": 13,
@@ -218,7 +222,7 @@
         {
           "source": "activitywatch",
           "kind": "window",
-          "detail": "firefox.exe - Dayflow on Hacker News / GitHub, Cronus (competing time trackers)",
+          "detail": "firefox.exe - Dayflow, Cronus (competing trackers) — product research for this build",
           "weight": 0.6,
           "duration_s": 286.0,
           "event_count": 9,
@@ -227,7 +231,7 @@
         {
           "source": "activitywatch",
           "kind": "afk",
-          "detail": "presence run 22:23-23:22, 58m56s at the machine",
+          "detail": "presence 22:23-23:22, one run",
           "weight": 0.95,
           "duration_s": 3536.0,
           "event_count": 0,
@@ -236,14 +240,13 @@
         {
           "source": "agent",
           "kind": "inference",
-          "detail": "17-minute gap 22:06-22:23 exceeds block_expand_gap_s (10m), so it is a real break and stays unallocated rather than bridged.",
+          "detail": "83 switches across 39 titles kept as one block; 22:06-22:23 gap left unallocated as a real break",
           "weight": 0.8,
           "duration_s": 0.0,
           "event_count": 0,
           "ref": ""
         }
       ],
-      "notes": "Continued work on the tracker: agent-based activity grouping, editing the day SKILL.md, and checking the dashboard at TimeTracker in Firefox. Kept as one block despite 83 switches across 39 titles — the x-counts show the terminal, editor and two local web UIs were interleaved, not sequential. Roughly 5 minutes of interleaved reading about competing tools (Dayflow on HN/GitHub, Cronus) is product research for this same build; below min_block_s and non-contiguous, so not split out. A short unrelated HN article (Nashville/eminent domain, 54s) is absorbed as incidental rather than broken out as a break.",
       "origin": "agent",
       "flags": [
         "off_hours"

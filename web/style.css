@@ -122,11 +122,16 @@ textarea { width: 100%; resize: vertical; font-family: inherit; }
 /* ---------------- banner ---------------- */
 
 .banner {
-  padding: 9px 20px;
+  padding: 9px 20px 10px;
   font-size: 13px;
   border-bottom: 1px solid var(--line);
-  display: flex; flex-wrap: wrap; gap: 6px 16px;
 }
+.banner ul { margin: 4px 0 0; padding-left: 20px; }
+.banner li { margin: 2px 0; }
+.banner .banner-count {
+  font-size: 11px; text-transform: uppercase; letter-spacing: .05em;
+}
+.banner .banner-notes { opacity: .8; }
 .banner.warn   { background: #fef6e7; color: #7a4c00; }
 .banner.info   { background: #eaf1fe; color: #1a3f8f; }
 @media (prefers-color-scheme: dark) {

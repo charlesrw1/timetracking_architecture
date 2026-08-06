@@ -107,19 +107,26 @@ function renderBanner() {
   const d = state.dayData;
   if (!d || state.view !== "day") { el.hidden = true; return; }
 
+  // One line per item. These are things to check before billing, so they are
+  // listed and countable rather than run together into a paragraph.
   const msgs = [];
-  if (d.backfill) {
-    msgs.push("Backfilled day — no ActivityWatch data existed. These blocks are inferred from calendar, mail and logs; treat them as an estimate to confirm.");
-  }
+  if (d.backfill) msgs.push("Backfilled — no ActivityWatch data; blocks inferred from calendar and mail.");
   (d.warnings || []).forEach((w) => msgs.push(w));
+
+  const notes = [];
   if (d.overlay && d.overlay.op_count) {
-    msgs.push(`${d.overlay.op_count} manual edit${d.overlay.op_count === 1 ? "" : "s"} applied.`);
+    notes.push(`${d.overlay.op_count} manual edit${d.overlay.op_count === 1 ? "" : "s"} applied`);
   }
 
-  if (!msgs.length) { el.hidden = true; return; }
+  if (!msgs.length && !notes.length) { el.hidden = true; return; }
   el.hidden = false;
-  el.className = "banner " + (d.backfill || (d.warnings || []).length ? "warn" : "info");
-  el.textContent = msgs.join("  •  ");
+  el.className = "banner " + (msgs.length ? "warn" : "info");
+  el.innerHTML =
+    (msgs.length
+      ? `<b class="banner-count">${msgs.length} to check</b>
+         <ul>${msgs.map((m) => `<li>${escapeHtml(m)}</li>`).join("")}</ul>` : "") +
+    (notes.length ? `<ul class="banner-notes">${notes.map((n) =>
+      `<li>${escapeHtml(n)}</li>`).join("")}</ul>` : "");
 }
 
 function renderDay() {
@@ -134,7 +141,6 @@ function renderDay() {
   });
 
   if (!d || !d.resolved) {
-    $("daySummary").textContent = d ? d.message : "";
     $("dayEmpty").hidden = false;
     $("dayEmpty").textContent = d ? d.message : "Nothing here yet.";
     renderTotals(null);
@@ -143,7 +149,6 @@ function renderDay() {
     return;
   }
 
-  $("daySummary").textContent = d.summary || "";
   $("dayEmpty").hidden = d.blocks.length > 0;
   if (!d.blocks.length) $("dayEmpty").textContent = "No blocks for this day.";
 
@@ -313,7 +318,11 @@ function renderSources(sources) {
     if (s.available && s.mode === "stub") { pill = "stub"; label = "stub"; }
     else if (s.available) { pill = "ok"; label = "ok"; }
 
-    const note = s.available ? (s.detail || `${s.span_count} spans`) : s.reason;
+    // A healthy source says everything it needs to with a span count; the
+    // adapter's prose is only worth the room when it explains a problem.
+    const note = !s.available ? s.reason
+      : s.mode === "stub" ? (s.detail || "synthetic data — do not bill")
+      : `${s.span_count} span${s.span_count === 1 ? "" : "s"}`;
     const row = document.createElement("div");
     row.className = "src";
     row.innerHTML =

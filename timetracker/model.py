@@ -203,6 +203,9 @@ class Block:
     title: str = ""
     confidence: float = 0.5
     provenance: list[Provenance] = field(default_factory=list)
+    # Exception, not routine. Provenance already says where a block came from;
+    # a note is for the rare judgement that provenance cannot carry, or for the
+    # user's own correction. Serialised only when non-empty.
     notes: str = ""
     origin: str = "heuristic"      # "heuristic" | "agent" | "manual"
     flags: list[str] = field(default_factory=list)   # "off_hours", "backfill", ...
@@ -216,7 +219,7 @@ class Block:
         return self.duration_s / 3600.0
 
     def to_dict(self) -> dict[str, Any]:
-        return {
+        d = {
             "id": self.id,
             "start": iso(self.start),
             "end": iso(self.end),
@@ -227,10 +230,12 @@ class Block:
             "duration_s": round(self.duration_s),
             "hours": round(self.hours, 3),
             "provenance": [p.to_dict() for p in self.provenance],
-            "notes": self.notes,
             "origin": self.origin,
             "flags": list(self.flags),
         }
+        if self.notes:
+            d["notes"] = self.notes
+        return d
 
     @classmethod
     def from_dict(cls, d: dict[str, Any]) -> "Block":
@@ -270,7 +275,9 @@ class SourceReport:
     event_count: int = 0
     span_count: int = 0
     reason: str = ""             # populated when available is False
-    detail: str = ""
+    detail: str = ""             # only worth surfacing for stub/unavailable
+                                 # sources; a healthy one says all it needs to
+                                 # with its span count
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -339,7 +346,9 @@ class ResolvedDay:
     origin: str = "heuristic"          # who produced this estimate
     backfill: bool = False
     sources: list[SourceReport] = field(default_factory=list)
-    summary: str = ""
+    # Short, listed, and only for things worth stopping over before billing --
+    # missing sources, synthetic data, single-source allocations. There is no
+    # prose summary of the day: the timeline is the summary.
     warnings: list[str] = field(default_factory=list)
 
     @property
@@ -355,7 +364,6 @@ class ResolvedDay:
             "origin": self.origin,
             "backfill": self.backfill,
             "total_hours": round(self.total_hours, 3),
-            "summary": self.summary,
             "warnings": list(self.warnings),
             "sources": [s.to_dict() for s in self.sources],
             "blocks": [b.to_dict() for b in self.blocks],
@@ -371,7 +379,8 @@ class ResolvedDay:
             origin=d.get("origin", "heuristic"),
             backfill=d.get("backfill", False),
             sources=[SourceReport.from_dict(s) for s in d.get("sources", [])],
-            summary=d.get("summary", ""),
+            # Days written before summaries were dropped still carry one on
+            # disk; it is read and discarded rather than migrated.
             warnings=list(d.get("warnings", [])),
         )
 

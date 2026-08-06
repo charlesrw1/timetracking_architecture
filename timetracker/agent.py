@@ -250,7 +250,6 @@ def cmd_write(args) -> int:
         origin="agent",
         backfill=backfill,
         sources=sources,
-        summary=payload.get("summary", ""),
         warnings=list(payload.get("warnings") or []) + warnings,
     )
     path = store.save_day(resolved)

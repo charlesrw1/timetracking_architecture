@@ -44,7 +44,7 @@ day without it is guesswork dressed up as an estimate.
 
 Note which tunables are *enforced* and which are *advisory*. Advisory values
 are defaults you should normally honour and may depart from when the evidence
-warrants — say so in the block's notes when you do.
+warrants — record that in the provenance entry it rests on when you do.
 
 ## Step 2 — Fetch the sources only you can reach
 
@@ -171,7 +171,7 @@ the block is plainly `break`.
 
 A plan filename beats a calendar title, which beats an email recipient, which
 beats adjacency. When two signals genuinely conflict, prefer the more specific
-one and say so in the block's notes.
+one and say so in the `detail` of the provenance entry you went with.
 
 ### Do not fill silence
 
@@ -197,8 +197,7 @@ Write `data/tmp-<day>.json`, then commit it:
 
 ```json
 {
-  "summary": "One or two sentences on how the day went and what is uncertain.",
-  "warnings": ["anything the user should check before billing"],
+  "warnings": ["chiefarchitect is STUB — 3h50m synthetic, not billed"],
   "blocks": [
     {
       "start": "2026-08-05T09:30:00-07:00",
@@ -206,7 +205,6 @@ Write `data/tmp-<day>.json`, then commit it:
       "category": "cad",
       "project": "palisades",
       "confidence": 0.82,
-      "notes": "Continuous CAD. The 09:52 Explorer/Everything excursion was navigation to a detail sheet for this plan, not separate work.",
       "provenance": [
         {"source": "chiefarchitect", "kind": "log",
          "detail": "session open palisades_v3.plan", "weight": 0.9},
@@ -228,6 +226,21 @@ py -m timetracker.agent write <day> data/tmp-<day>.json
 
 Every block needs provenance the user can hover and check. `detail` is read by
 a human — write `chiefarchitect.exe - palisades_v3.plan`, not a dict dump.
+
+**Keep the write lean.** There is no day summary — the timeline is the summary,
+and a paragraph restating it is noise. Blocks take no `notes` either: provenance
+already says where the block came from, and reasoning that belongs to a specific
+piece of evidence goes in that entry's `detail`. Write `notes` only for a
+judgement no provenance entry can carry, and expect that to be rare.
+
+`warnings` is a **short list of things that could put a wrong number on an
+invoice** — a missing or synthetic source, an allocation resting on one
+uncorroborated signal, a total that looks wrong, a stale line in the brief. One
+line each, under about fifteen words, no lead-in and no restating of what the
+blocks already show. Nothing routine: off-hours flags, ordinary `unassigned`
+time and normal gaps are visible on the timeline and are not warnings. If there
+is nothing of that weight, write none — an empty list is the normal result for
+an ordinary day.
 
 When a block rests on your reasoning rather than a source, say so with
 `{"source": "agent", "kind": "inference", ...}`; when it rests on something you
