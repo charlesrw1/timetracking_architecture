@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TimeTracker</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="mark"></span>
+    <h1>TimeTracker</h1>
+  </div>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab is-active" data-view="day">Day</button>
+    <button class="tab" data-view="week">Week</button>
+    <button class="tab" data-view="projects">Projects</button>
+  </nav>
+
+  <div class="topbar-right">
+    <div class="datenav">
+      <button id="prevDay"  title="Previous">&#8249;</button>
+      <input type="date" id="datePicker">
+      <button id="nextDay"  title="Next">&#8250;</button>
+      <button id="todayBtn" class="ghost">Today</button>
+    </div>
+  </div>
+</header>
+
+<div id="banner" class="banner" hidden></div>
+
+<main>
+  <!-- ================= DAY ================= -->
+  <section class="view is-active" id="view-day">
+    <div class="day-layout">
+
+      <div class="timeline-panel">
+        <div class="panel-head">
+          <div>
+            <h2 id="dayTitle">&nbsp;</h2>
+            <p class="subtle" id="daySummary">&nbsp;</p>
+          </div>
+          <div class="panel-actions">
+            <label class="colorby">
+              Colour by
+              <select id="colorBy">
+                <option value="category">Category</option>
+                <option value="project">Project</option>
+              </select>
+            </label>
+            <button id="collectBtn" class="ghost" title="Re-gather ActivityWatch and stored MCP evidence. Allocating it is done by /day in Claude Code.">Refresh evidence</button>
+            <button id="undoBtn" class="ghost" title="Undo the last manual edit">Undo</button>
+            <button id="resetBtn" class="ghost danger" title="Discard every manual edit for this day">Reset edits</button>
+          </div>
+        </div>
+
+        <div class="timeline-scroll">
+          <div class="timeline" id="timeline"></div>
+        </div>
+        <p class="empty" id="dayEmpty" hidden></p>
+      </div>
+
+      <aside class="side">
+        <div class="card">
+          <h3>Totals</h3>
+          <div class="bigstat">
+            <span id="statHours">0.0</span><small>h tracked</small>
+          </div>
+          <div class="statrow">
+            <span>Billable</span><b id="statBillable">0.0h</b>
+          </div>
+          <div class="statrow">
+            <span>Unassigned</span><b id="statUnassigned">0.0h</b>
+          </div>
+          <div class="statrow">
+            <span>Low confidence</span><b id="statLowConf">0.0h</b>
+          </div>
+          <div class="statrow">
+            <span>Manually edited</span><b id="statEdited">0.0h</b>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>By project</h3>
+          <div id="dayByProject" class="breakdown"></div>
+        </div>
+
+        <div class="card">
+          <h3>By category</h3>
+          <div id="dayByCategory" class="breakdown"></div>
+        </div>
+
+        <div class="card">
+          <h3>Sources</h3>
+          <div id="daySources" class="sources"></div>
+        </div>
+
+        <div class="card" id="addCard">
+          <h3>Add a block</h3>
+          <div class="form-row">
+            <label>From <input type="time" id="newStart" value="09:00"></label>
+            <label>To <input type="time" id="newEnd" value="10:00"></label>
+          </div>
+          <div class="form-row">
+            <label>Category <select id="newCategory"></select></label>
+          </div>
+          <div class="form-row">
+            <label>Project <select id="newProject"></select></label>
+          </div>
+          <button id="addBlockBtn" class="primary">Add block</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= WEEK ================= -->
+  <section class="view" id="view-week">
+    <div class="panel-head">
+      <div>
+        <h2 id="weekTitle">&nbsp;</h2>
+        <p class="subtle" id="weekSummary">&nbsp;</p>
+      </div>
+    </div>
+
+    <div class="week-grid">
+      <div class="card wide">
+        <h3>Hours per day</h3>
+        <div class="weekbars" id="weekBars"></div>
+      </div>
+      <div class="card">
+        <h3>By project</h3>
+        <div id="weekByProject" class="breakdown"></div>
+      </div>
+      <div class="card">
+        <h3>By category</h3>
+        <div id="weekByCategory" class="breakdown"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Project &times; category</h3>
+      <div class="table-scroll">
+        <table class="matrix" id="weekMatrix"></table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="view" id="view-projects">
+    <div class="panel-head">
+      <div>
+        <h2>Projects</h2>
+        <p class="subtle" id="projectsRange">&nbsp;</p>
+      </div>
+      <div class="panel-actions">
+        <label>From <input type="date" id="projFrom"></label>
+        <label>To <input type="date" id="projTo"></label>
+        <button id="projApply" class="ghost">Apply</button>
+      </div>
+    </div>
+
+    <div id="projectCards" class="project-cards"></div>
+    <div class="card" id="projectDetail" hidden></div>
+  </section>
+</main>
+
+<!-- hover provenance -->
+<div id="tooltip" class="tooltip" hidden></div>
+
+<!-- block editor -->
+<div id="editor" class="editor" hidden>
+  <div class="editor-head">
+    <h3 id="editTitle">Edit block</h3>
+    <button id="editClose" class="ghost">&times;</button>
+  </div>
+  <div class="editor-body">
+    <div class="form-row">
+      <label>From <input type="time" id="editStart"></label>
+      <label>To <input type="time" id="editEnd"></label>
+    </div>
+    <div class="form-row">
+      <label>Category <select id="editCategory"></select></label>
+    </div>
+    <div class="form-row">
+      <label>Project <select id="editProject"></select></label>
+    </div>
+    <div class="form-row">
+      <label>Notes <textarea id="editNotes" rows="2" placeholder="What was this actually?"></textarea></label>
+    </div>
+    <div class="form-row split-row">
+      <label>Split at <input type="time" id="editSplitAt"></label>
+      <button id="editSplit" class="ghost">Split</button>
+    </div>
+    <div id="editProvenance" class="prov-list"></div>
+  </div>
+  <div class="editor-foot">
+    <button id="editDelete" class="ghost danger">Delete block</button>
+    <button id="editSave" class="primary">Save changes</button>
+  </div>
+</div>
+<div id="scrim" class="scrim" hidden></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

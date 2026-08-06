@@ -1,0 +1,240 @@
+# TimeTracker configuration -- IDENTIFIERS AND ARITHMETIC ONLY.
+#
+# This file declares what *exists*: which project and category ids are legal,
+# what colour they render, where the day boundaries fall, how long a gap has to
+# be before it counts. It contains no rules about what work *is*. There is no
+# app-to-category table and no project keyword list, on purpose: deciding that
+# a window title belongs to the Palisades job is judgement, and judgement lives
+# in the agent.
+#
+# What those ids MEAN is described in prose in config/context.md, which the
+# /day skill reads before it allocates anything. Adding a project means adding
+# an id here and a paragraph there.
+#
+# Read-only at runtime (parsed with stdlib tomllib). The dashboard caches for 5s.
+
+[general]
+timezone = "America/Los_Angeles"
+# Days are bounded by these local times. Activity outside is still captured but
+# flagged as "off_hours" so it does not silently inflate billable totals.
+work_day_start = "07:00"
+work_day_end = "19:00"
+# Sanity ceiling. A resolved day exceeding this is flagged for review.
+max_day_hours = 14.0
+
+
+# ---------------------------------------------------------------------------
+# Tunables. Two kinds live here, and the difference matters.
+#
+# ENFORCED values are applied by code. They are pure arithmetic on timestamps
+# -- no judgement about what an activity means -- so a machine can apply them
+# exactly and repeatably.
+#
+# ADVISORY values are read by the agent and stated in the /day skill as
+# defaults it should normally honour. The agent may depart from them when the
+# evidence clearly warrants it, and is required to say so in the block's notes
+# when it does. They are guidance, not a rule engine; that is the whole point
+# of putting judgement in a judgement layer.
+# ---------------------------------------------------------------------------
+[tunables]
+
+# -- enforced ---------------------------------------------------------------
+
+# An AFK stretch shorter than this does not break a presence run: you looked
+# away, you did not stop working. Applied by the ActivityWatch adapter.
+afk_absorb_s = 600
+
+# Consecutive window events with a byte-identical app+title separated by less
+# than this collapse into one span. This is deduplication, not grouping -- it
+# only ever merges things that are literally the same window.
+merge_gap_s = 300
+
+# Calendar events shorter than this are dropped as meeting evidence.
+min_meeting_s = 300
+
+# Nominal composition time credited to a sent email. Sent mail is a point in
+# time, not an interval, so this is an admitted guess kept at low weight.
+email_nominal_s = 300
+
+# Backfilled days (no ActivityWatch data) can never exceed this confidence,
+# since they rest on calendar and mail inference alone. Applied at write time.
+backfill_confidence_cap = 0.6
+
+# Below this a block renders hatched in the dashboard as "needs review".
+low_confidence_below = 0.45
+
+# -- advisory (the agent reads these; it may override with a stated reason) --
+
+# Seconds of no input before ActivityWatch calls you AFK. Must match the
+# aw-watcher-afk setting to be meaningful; 180 is the AW default. The agent
+# needs this to know how much idle time is already invisible in the data.
+afk_timeout_s = 180
+
+# Rough scale of a "brief excursion". An interruption shorter than this that
+# returns to the same work is normally part of that work, not its own block.
+context_switch_grace_s = 240
+
+# Blocks shorter than this normally are not worth standing alone.
+min_block_s = 300
+
+# Gaps between two resolved blocks shorter than this are closed by expanding the
+# neighbouring blocks to meet, rather than left as holes in the day. The day is
+# an approximate account of where time went, and a two-minute hole is noise, not
+# information. Above this the gap is real and stays unallocated -- a genuine
+# break should remain visible. Expansion never crosses a category or project
+# change without the agent saying so in the notes, and never invents activity
+# outside the outer bracket of observed presence.
+block_expand_gap_s = 600
+
+# How far unattributed time may reach to inherit a neighbour's project before
+# the gap reads as a new work session rather than a continuation.
+project_carry_gap_s = 1800
+
+# How far a calendar event may be shifted to line up with observed activity
+# when a meeting clearly ran late or started early.
+meeting_snap_s = 900
+
+
+# ---------------------------------------------------------------------------
+# Categories. Ids, labels and colours only -- `billable` drives the
+# invoice-facing rollups. What actually counts as "cad" or "admin" is described
+# in config/context.md; an id listed here that context.md never explains will
+# be attributed badly, so add both together.
+# ---------------------------------------------------------------------------
+[[categories]]
+id = "cad"
+label = "CAD / Modeling"
+color = "#3b82f6"
+billable = true
+
+[[categories]]
+id = "drafting"
+label = "Drafting / Docs"
+color = "#6366f1"
+billable = true
+
+[[categories]]
+id = "meeting"
+label = "Meetings"
+color = "#f59e0b"
+billable = true
+
+[[categories]]
+id = "email"
+label = "Email / Correspondence"
+color = "#10b981"
+billable = true
+
+[[categories]]
+id = "research"
+label = "Research / Code Review"
+color = "#8b5cf6"
+billable = true
+
+[[categories]]
+id = "site"
+label = "Site Visit / Field"
+color = "#ec4899"
+billable = true
+
+[[categories]]
+id = "admin"
+label = "Admin / Business"
+color = "#64748b"
+billable = false
+
+[[categories]]
+id = "break"
+label = "Break / Personal"
+color = "#94a3b8"
+billable = false
+
+[[categories]]
+id = "unknown"
+label = "Unattributed"
+color = "#cbd5e1"
+billable = false
+
+
+# ---------------------------------------------------------------------------
+# Projects. Ids the writer validates against, and colours the dashboard draws.
+#
+# There are no match terms. Describe each job in config/context.md instead --
+# owner name, email, site address, where its files live, what the plan files
+# are called -- and let the agent work out that "Re: permit set" to
+# bsmith4@gmail.com is the Palisades job. It can open the document and look;
+# a substring list cannot.
+#
+# Replace these placeholders with your real jobs, here and in context.md.
+# ---------------------------------------------------------------------------
+[[projects]]
+id = "palisades"
+label = "Palisades Residence"
+client = "Hartley"
+color = "#0ea5e9"
+active = true
+
+[[projects]]
+id = "millvalley"
+label = "Mill Valley Remodel"
+client = "Okonkwo"
+color = "#14b8a6"
+active = true
+
+[[projects]]
+id = "cedar"
+label = "Cedar St. ADU"
+client = "Batra"
+color = "#f97316"
+active = true
+
+[[projects]]
+id = "internal"
+label = "Internal / Practice"
+client = ""
+color = "#71717a"
+active = true
+
+[[projects]]
+id = "unassigned"
+label = "Unassigned"
+client = ""
+color = "#d4d4d8"
+active = true
+
+
+# ---------------------------------------------------------------------------
+# Source adapters. Disabled or stubbed sources still appear in the bundle with
+# an explicit availability reason, so the agent knows what it is missing
+# rather than silently assuming absence means idle.
+# ---------------------------------------------------------------------------
+[sources.activitywatch]
+enabled = true
+mode = "live"
+base_url = "http://localhost:5600"
+# ActivityWatch was installed on this date; earlier days are backfill-only.
+data_begins = "2026-08-05"
+
+[sources.chiefarchitect]
+enabled = true
+mode = "stub"            # -> "live" once the log path on the CAD machine is reachable
+log_glob = ""            # e.g. "//CADBOX/Users/charl/AppData/Local/Chief Architect/Logs/*.log"
+note = "Runs on a different machine. Stub emits plausible CAD sessions for pipeline testing."
+
+[sources.gcal]
+enabled = true
+mode = "mcp"             # fetched by the /day skill via MCP, dropped into data/inbox/
+
+[sources.gmail]
+enabled = true
+mode = "mcp"
+
+[sources.zoom]
+enabled = true
+mode = "stub"
+note = "No Zoom install found on this machine. Meet/Zoom currently inferred via calendar + browser titles."
+
+[sources.outlook]
+enabled = false
+mode = "stub"
+note = "Local Outlook data exists; real integration needs Graph API or OST parsing."

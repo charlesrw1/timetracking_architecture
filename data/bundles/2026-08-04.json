@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "day": "2026-08-04",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-08-05T22:06:04-07:00",
+  "backfill": true,
+  "sources": [
+    {
+      "name": "gcal",
+      "available": true,
+      "mode": "mcp",
+      "event_count": 0,
+      "span_count": 0,
+      "reason": "",
+      "detail": "0 timed event(s)"
+    },
+    {
+      "name": "chiefarchitect",
+      "available": true,
+      "mode": "stub",
+      "event_count": 2,
+      "span_count": 2,
+      "reason": "",
+      "detail": "STUB DATA -- 2 synthetic session(s) on millvalley_v1.plan; not real activity"
+    },
+    {
+      "name": "gmail",
+      "available": true,
+      "mode": "mcp",
+      "event_count": 2,
+      "span_count": 1,
+      "reason": "",
+      "detail": "2 sent message(s) in 1 correspondence block(s)"
+    },
+    {
+      "name": "zoom",
+      "available": true,
+      "mode": "stub",
+      "event_count": 0,
+      "span_count": 0,
+      "reason": "",
+      "detail": "No Zoom install found on this machine. Meet/Zoom currently inferred via calendar + browser titles."
+    },
+    {
+      "name": "outlook",
+      "available": false,
+      "mode": "disabled",
+      "event_count": 0,
+      "span_count": 0,
+      "reason": "disabled in config.toml",
+      "detail": ""
+    },
+    {
+      "name": "activitywatch",
+      "available": false,
+      "mode": "live",
+      "event_count": 0,
+      "span_count": 0,
+      "reason": "day predates ActivityWatch install (2026-08-05)",
+      "detail": "backfill this day from calendar, mail and CAD logs instead"
+    }
+  ],
+  "spans": [
+    {
+      "source": "gmail",
+      "start": "2026-08-04T00:42:59-07:00",
+      "end": "2026-08-04T00:48:34-07:00",
+      "label": "Test — Claude email setup (+1 more)",
+      "app": "",
+      "category_hint": "email",
+      "project_hint": "",
+      "weight": 0.45,
+      "event_count": 2,
+      "data": {
+        "subjects": [
+          "Test — Claude email setup",
+          "Re: Test — Claude email setup"
+        ],
+        "recipients": [
+          "charlierweiler+claude@gmail.com"
+        ]
+      }
+    },
+    {
+      "source": "chiefarchitect",
+      "start": "2026-08-04T09:42:00-07:00",
+      "end": "2026-08-04T11:13:00-07:00",
+      "label": "millvalley_v1.plan (stub)",
+      "app": "chiefarchitect.exe",
+      "category_hint": "cad",
+      "project_hint": "millvalley",
+      "weight": 0.85,
+      "event_count": 1,
+      "data": {
+        "plan_file": "millvalley_v1.plan",
+        "synthetic": true,
+        "stub": true
+      }
+    },
+    {
+      "source": "chiefarchitect",
+      "start": "2026-08-04T14:55:00-07:00",
+      "end": "2026-08-04T16:10:00-07:00",
+      "label": "millvalley_v1.plan (stub)",
+      "app": "chiefarchitect.exe",
+      "category_hint": "cad",
+      "project_hint": "millvalley",
+      "weight": 0.85,
+      "event_count": 1,
+      "data": {
+        "plan_file": "millvalley_v1.plan",
+        "synthetic": true,
+        "stub": true
+      }
+    }
+  ],
+  "events": [
+    {
+      "source": "gmail",
+      "kind": "sent",
+      "start": "2026-08-04T00:42:59-07:00",
+      "end": "2026-08-04T00:47:59-07:00",
+      "title": "Test — Claude email setup",
+      "app": "",
+      "data": {
+        "to": [
+          "charlierweiler+claude@gmail.com"
+        ],
+        "thread_id": "19fcbb991ce85088"
+      },
+      "ref": "19fcbb9cd71a246a"
+    },
+    {
+      "source": "gmail",
+      "kind": "sent",
+      "start": "2026-08-04T00:43:34-07:00",
+      "end": "2026-08-04T00:48:34-07:00",
+      "title": "Re: Test — Claude email setup",
+      "app": "",
+      "data": {
+        "to": [
+          "charlierweiler+claude@gmail.com"
+        ],
+        "thread_id": "19fcbb991ce85088"
+      },
+      "ref": "19fcbba5956c5b27"
+    },
+    {
+      "source": "chiefarchitect",
+      "kind": "log",
+      "start": "2026-08-04T09:42:00-07:00",
+      "end": "2026-08-04T11:13:00-07:00",
+      "title": "session open millvalley_v1.plan",
+      "app": "chiefarchitect.exe",
+      "data": {
+        "plan_file": "millvalley_v1.plan",
+        "synthetic": true
+      },
+      "ref": "stub-2026-08-04-0"
+    },
+    {
+      "source": "chiefarchitect",
+      "kind": "log",
+      "start": "2026-08-04T14:55:00-07:00",
+      "end": "2026-08-04T16:10:00-07:00",
+      "title": "session open millvalley_v1.plan",
+      "app": "chiefarchitect.exe",
+      "data": {
+        "plan_file": "millvalley_v1.plan",
+        "synthetic": true
+      },
+      "ref": "stub-2026-08-04-1"
+    }
+  ],
+  "notes": [
+    "BACKFILL DAY: day predates ActivityWatch install (2026-08-05). Time here is inferred from calendar, mail and logs -- treat totals as an estimate to be confirmed, not a record.",
+    "source 'chiefarchitect' supplied SYNTHETIC data: STUB DATA -- 2 synthetic session(s) on millvalley_v1.plan; not real activity",
+    "source 'outlook' unavailable: disabled in config.toml",
+    "source 'activitywatch' unavailable: day predates ActivityWatch install (2026-08-05)"
+  ]
+}

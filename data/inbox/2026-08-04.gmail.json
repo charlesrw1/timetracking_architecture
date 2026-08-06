@@ -1,0 +1,18 @@
+{
+  "messages": [
+    {
+      "id": "19fcbb9cd71a246a",
+      "thread_id": "19fcbb991ce85088",
+      "subject": "Test — Claude email setup",
+      "date": "2026-08-04T07:42:59Z",
+      "toRecipients": ["charlierweiler+claude@gmail.com"]
+    },
+    {
+      "id": "19fcbba5956c5b27",
+      "thread_id": "19fcbb991ce85088",
+      "subject": "Re: Test — Claude email setup",
+      "date": "2026-08-04T07:43:34Z",
+      "toRecipients": ["charlierweiler+claude@gmail.com"]
+    }
+  ]
+}

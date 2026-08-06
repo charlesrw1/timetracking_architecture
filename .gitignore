@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+
+# Scratch files handed to `agent write`; the committed day lives in data/days.
+data/tmp-*.json

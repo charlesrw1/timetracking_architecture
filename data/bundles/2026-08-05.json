@@ -1,0 +1,6283 @@
+{
+  "schema": 1,
+  "day": "2026-08-05",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-08-05T23:25:09-07:00",
+  "backfill": false,
+  "sources": [
+    {
+      "name": "gcal",
+      "available": true,
+      "mode": "mcp",
+      "event_count": 1,
+      "span_count": 1,
+      "reason": "",
+      "detail": "1 timed event(s)"
+    },
+    {
+      "name": "chiefarchitect",
+      "available": true,
+      "mode": "stub",
+      "event_count": 2,
+      "span_count": 2,
+      "reason": "",
+      "detail": "STUB DATA -- 2 synthetic session(s) on palisades_v1.plan; not real activity"
+    },
+    {
+      "name": "gmail",
+      "available": true,
+      "mode": "mcp",
+      "event_count": 0,
+      "span_count": 0,
+      "reason": "",
+      "detail": "0 sent message(s) in 0 correspondence block(s)"
+    },
+    {
+      "name": "zoom",
+      "available": true,
+      "mode": "stub",
+      "event_count": 0,
+      "span_count": 0,
+      "reason": "",
+      "detail": "No Zoom install found on this machine. Meet/Zoom currently inferred via calendar + browser titles."
+    },
+    {
+      "name": "outlook",
+      "available": false,
+      "mode": "disabled",
+      "event_count": 0,
+      "span_count": 0,
+      "reason": "disabled in config.toml",
+      "detail": ""
+    },
+    {
+      "name": "activitywatch",
+      "available": true,
+      "mode": "live",
+      "event_count": 353,
+      "span_count": 118,
+      "reason": "",
+      "detail": "351 window events in 2 presence run(s), 1.5h observed at the machine, 1.0h focused"
+    }
+  ],
+  "spans": [
+    {
+      "source": "chiefarchitect",
+      "start": "2026-08-05T09:50:00-07:00",
+      "end": "2026-08-05T11:56:00-07:00",
+      "label": "palisades_v1.plan (stub)",
+      "app": "chiefarchitect.exe",
+      "weight": 0.85,
+      "event_count": 1,
+      "data": {
+        "plan_file": "palisades_v1.plan",
+        "synthetic": true,
+        "stub": true
+      }
+    },
+    {
+      "source": "gcal",
+      "start": "2026-08-05T13:15:00-07:00",
+      "end": "2026-08-05T15:15:00-07:00",
+      "label": "event palisades house",
+      "app": "",
+      "weight": 0.65,
+      "event_count": 1,
+      "data": {
+        "location": "",
+        "description": "",
+        "attendees": [],
+        "response_status": "accepted",
+        "calendar": "",
+        "ref": "0950535meeabej3uc6pcvdm30k"
+      }
+    },
+    {
+      "source": "chiefarchitect",
+      "start": "2026-08-05T13:50:00-07:00",
+      "end": "2026-08-05T15:34:00-07:00",
+      "label": "palisades_v1.plan (stub)",
+      "app": "chiefarchitect.exe",
+      "weight": 0.85,
+      "event_count": 1,
+      "data": {
+        "plan_file": "palisades_v1.plan",
+        "synthetic": true,
+        "stub": true
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:36:46-07:00",
+      "end": "2026-08-05T21:37:06-07:00",
+      "label": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:37:19-07:00",
+      "end": "2026-08-05T21:37:31-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:37:32-07:00",
+      "end": "2026-08-05T21:37:44-07:00",
+      "label": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:37:50-07:00",
+      "end": "2026-08-05T21:45:32-07:00",
+      "label": "*claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad",
+      "app": "notepad.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "notepad.exe",
+        "title": "*claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:45:43-07:00",
+      "end": "2026-08-05T21:45:58-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:46:48-07:00",
+      "end": "2026-08-05T21:46:54-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:46:55-07:00",
+      "end": "2026-08-05T21:47:43-07:00",
+      "label": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:47:54-07:00",
+      "end": "2026-08-05T21:48:12-07:00",
+      "label": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:48:46-07:00",
+      "end": "2026-08-05T21:49:22-07:00",
+      "label": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:49:55-07:00",
+      "end": "2026-08-05T21:50:03-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:50:04-07:00",
+      "end": "2026-08-05T21:50:14-07:00",
+      "label": "Style Configurator",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "Style Configurator"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:50:15-07:00",
+      "end": "2026-08-05T21:50:22-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:50:27-07:00",
+      "end": "2026-08-05T21:51:06-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:51:12-07:00",
+      "end": "2026-08-05T21:51:28-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:51:30-07:00",
+      "end": "2026-08-05T21:53:09-07:00",
+      "label": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:53:21-07:00",
+      "end": "2026-08-05T21:53:40-07:00",
+      "label": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:54:03-07:00",
+      "end": "2026-08-05T21:55:27-07:00",
+      "label": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:55:39-07:00",
+      "end": "2026-08-05T21:56:15-07:00",
+      "label": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:57:04-07:00",
+      "end": "2026-08-05T21:57:40-07:00",
+      "label": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:58:28-07:00",
+      "end": "2026-08-05T21:59:21-07:00",
+      "label": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 4,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T21:59:32-07:00",
+      "end": "2026-08-05T21:59:47-07:00",
+      "label": "✳ Claude Code",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude Code"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:00:08-07:00",
+      "end": "2026-08-05T22:00:15-07:00",
+      "label": "✳ Set up local sync for Google Drive folder",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up local sync for Google Drive folder"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:00:37-07:00",
+      "end": "2026-08-05T22:00:55-07:00",
+      "label": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:01:53-07:00",
+      "end": "2026-08-05T22:02:07-07:00",
+      "label": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:02:10-07:00",
+      "end": "2026-08-05T22:02:26-07:00",
+      "label": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:02:32-07:00",
+      "end": "2026-08-05T22:02:37-07:00",
+      "label": "Google Drive",
+      "app": "GoogleDriveFS.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "GoogleDriveFS.exe",
+        "title": "Google Drive"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:03:06-07:00",
+      "end": "2026-08-05T22:03:23-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:03:26-07:00",
+      "end": "2026-08-05T22:03:41-07:00",
+      "label": "Google Drive",
+      "app": "GoogleDriveFS.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "GoogleDriveFS.exe",
+        "title": "Google Drive"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:03:46-07:00",
+      "end": "2026-08-05T22:04:01-07:00",
+      "label": "charlie_macbook",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "charlie_macbook"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:04:06-07:00",
+      "end": "2026-08-05T22:04:12-07:00",
+      "label": "Desktop",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:05:45-07:00",
+      "end": "2026-08-05T22:06:08-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:23:15-07:00",
+      "end": "2026-08-05T22:23:40-07:00",
+      "label": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:23:41-07:00",
+      "end": "2026-08-05T22:25:17-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:25:18-07:00",
+      "end": "2026-08-05T22:25:28-07:00",
+      "label": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:25:29-07:00",
+      "end": "2026-08-05T22:25:46-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:25:48-07:00",
+      "end": "2026-08-05T22:25:56-07:00",
+      "label": "Google Drive",
+      "app": "GoogleDriveFS.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "GoogleDriveFS.exe",
+        "title": "Google Drive"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:26:13-07:00",
+      "end": "2026-08-05T22:26:20-07:00",
+      "label": "notes",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:26:21-07:00",
+      "end": "2026-08-05T22:26:28-07:00",
+      "label": "pc_documentation",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "pc_documentation"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:26:31-07:00",
+      "end": "2026-08-05T22:26:40-07:00",
+      "label": "notes",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:26:46-07:00",
+      "end": "2026-08-05T22:26:54-07:00",
+      "label": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\programs.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\programs.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:26:55-07:00",
+      "end": "2026-08-05T22:27:28-07:00",
+      "label": "*G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\programs.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\programs.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:28:05-07:00",
+      "end": "2026-08-05T22:28:14-07:00",
+      "label": "journal",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "journal"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:28:22-07:00",
+      "end": "2026-08-05T22:28:37-07:00",
+      "label": "notes",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:28:48-07:00",
+      "end": "2026-08-05T22:28:56-07:00",
+      "label": "journal",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "explorer.exe",
+        "title": "journal"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:29:13-07:00",
+      "end": "2026-08-05T22:29:25-07:00",
+      "label": "Documents",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "explorer.exe",
+        "title": "Documents"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:29:29-07:00",
+      "end": "2026-08-05T22:29:36-07:00",
+      "label": "notes/ - Everything",
+      "app": "Everything.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "Everything.exe",
+        "title": "notes/ - Everything"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:29:38-07:00",
+      "end": "2026-08-05T22:29:47-07:00",
+      "label": "notes/ .md - Everything",
+      "app": "Everything.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "Everything.exe",
+        "title": "notes/ .md - Everything"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:29:49-07:00",
+      "end": "2026-08-05T22:29:55-07:00",
+      "label": "Desktop",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:29:56-07:00",
+      "end": "2026-08-05T22:30:03-07:00",
+      "label": "C:\\Users\\charl\\.claude\\CLAUDE.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\.claude\\CLAUDE.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:30:05-07:00",
+      "end": "2026-08-05T22:30:22-07:00",
+      "label": "Desktop",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:30:30-07:00",
+      "end": "2026-08-05T22:30:35-07:00",
+      "label": "Charles Weiler",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "Charles Weiler"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:30:38-07:00",
+      "end": "2026-08-05T22:30:43-07:00",
+      "label": "journal",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "journal"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:30:47-07:00",
+      "end": "2026-08-05T22:31:01-07:00",
+      "label": "notes",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:31:11-07:00",
+      "end": "2026-08-05T22:31:18-07:00",
+      "label": "G:\\Other computers\\charlie_macbook\\notes\\sessions\\how_money_works.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\sessions\\how_money_works.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:31:27-07:00",
+      "end": "2026-08-05T22:31:48-07:00",
+      "label": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:32:03-07:00",
+      "end": "2026-08-05T22:32:25-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\README.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\README.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:32:29-07:00",
+      "end": "2026-08-05T22:32:48-07:00",
+      "label": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:32:49-07:00",
+      "end": "2026-08-05T22:34:32-07:00",
+      "label": "✳ Claude Code",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude Code"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:34:54-07:00",
+      "end": "2026-08-05T22:35:19-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:35:43-07:00",
+      "end": "2026-08-05T22:36:15-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:36:21-07:00",
+      "end": "2026-08-05T22:36:38-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:37:23-07:00",
+      "end": "2026-08-05T22:37:41-07:00",
+      "label": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:38:21-07:00",
+      "end": "2026-08-05T22:39:31-07:00",
+      "label": "✳ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:39:43-07:00",
+      "end": "2026-08-05T22:39:55-07:00",
+      "label": "Active Threads | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Active Threads | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:39:56-07:00",
+      "end": "2026-08-05T22:40:43-07:00",
+      "label": "Nashville uses eminent domain to block data center near zoo | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Nashville uses eminent domain to block data center near zoo | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:40:45-07:00",
+      "end": "2026-08-05T22:41:04-07:00",
+      "label": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:41:35-07:00",
+      "end": "2026-08-05T22:42:09-07:00",
+      "label": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:42:41-07:00",
+      "end": "2026-08-05T22:43:18-07:00",
+      "label": "✳ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:43:22-07:00",
+      "end": "2026-08-05T22:48:16-07:00",
+      "label": "*new 22 - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 22 - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:48:59-07:00",
+      "end": "2026-08-05T22:49:16-07:00",
+      "label": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:49:25-07:00",
+      "end": "2026-08-05T22:49:34-07:00",
+      "label": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:49:41-07:00",
+      "end": "2026-08-05T22:50:09-07:00",
+      "label": "✳ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:50:28-07:00",
+      "end": "2026-08-05T22:50:46-07:00",
+      "label": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:52:56-07:00",
+      "end": "2026-08-05T22:54:05-07:00",
+      "label": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 5,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:54:20-07:00",
+      "end": "2026-08-05T22:54:56-07:00",
+      "label": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:55:28-07:00",
+      "end": "2026-08-05T22:55:46-07:00",
+      "label": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:56:02-07:00",
+      "end": "2026-08-05T22:56:37-07:00",
+      "label": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:57:50-07:00",
+      "end": "2026-08-05T22:57:58-07:00",
+      "label": "TimeTrackerMVP",
+      "app": "explorer.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "explorer.exe",
+        "title": "TimeTrackerMVP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:58:03-07:00",
+      "end": "2026-08-05T22:58:37-07:00",
+      "label": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:58:40-07:00",
+      "end": "2026-08-05T22:58:52-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T22:59:23-07:00",
+      "end": "2026-08-05T22:59:35-07:00",
+      "label": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:00:19-07:00",
+      "end": "2026-08-05T23:00:28-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:00:55-07:00",
+      "end": "2026-08-05T23:02:46-07:00",
+      "label": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:03:07-07:00",
+      "end": "2026-08-05T23:05:28-07:00",
+      "label": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++",
+      "app": "notepad++.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:06:08-07:00",
+      "end": "2026-08-05T23:06:15-07:00",
+      "label": "Nashville uses eminent domain to block data center near zoo | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Nashville uses eminent domain to block data center near zoo | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:06:23-07:00",
+      "end": "2026-08-05T23:06:37-07:00",
+      "label": "I use ActivityWatch which has a browser and vs code plugin and it just tracks wh... | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "I use ActivityWatch which has a browser and vs code plugin and it just tracks wh... | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:06:44-07:00",
+      "end": "2026-08-05T23:08:34-07:00",
+      "label": "✳ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Implement intelligent activity grouping with Agent MCP"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:08:35-07:00",
+      "end": "2026-08-05T23:08:40-07:00",
+      "label": "✳ Claude Code",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude Code"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:09:09-07:00",
+      "end": "2026-08-05T23:09:27-07:00",
+      "label": "⠂ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Run day skill and make dashboard live"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:09:43-07:00",
+      "end": "2026-08-05T23:10:18-07:00",
+      "label": "⠐ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run day skill and make dashboard live"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:10:26-07:00",
+      "end": "2026-08-05T23:10:33-07:00",
+      "label": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:10:49-07:00",
+      "end": "2026-08-05T23:11:31-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:11:32-07:00",
+      "end": "2026-08-05T23:11:41-07:00",
+      "label": "✳ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run day skill and make dashboard live"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:11:42-07:00",
+      "end": "2026-08-05T23:11:48-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:11:49-07:00",
+      "end": "2026-08-05T23:12:30-07:00",
+      "label": "✳ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run day skill and make dashboard live"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:13:27-07:00",
+      "end": "2026-08-05T23:13:41-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:14:02-07:00",
+      "end": "2026-08-05T23:15:15-07:00",
+      "label": "Cronus — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Cronus — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:15:17-07:00",
+      "end": "2026-08-05T23:15:34-07:00",
+      "label": "moritzWa/cronus: AI Smart Screen Time Desktopp App — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "moritzWa/cronus: AI Smart Screen Time Desktopp App — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:15:35-07:00",
+      "end": "2026-08-05T23:15:45-07:00",
+      "label": "Cronus — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Cronus — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:15:46-07:00",
+      "end": "2026-08-05T23:16:19-07:00",
+      "label": "I stopped tracking my time. Now I can't focus | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "I stopped tracking my time. Now I can't focus | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:16:21-07:00",
+      "end": "2026-08-05T23:16:38-07:00",
+      "label": "✳ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run day skill and make dashboard live"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:16:39-07:00",
+      "end": "2026-08-05T23:16:46-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:16:48-07:00",
+      "end": "2026-08-05T23:16:53-07:00",
+      "label": "Cronus — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Cronus — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:16:54-07:00",
+      "end": "2026-08-05T23:17:06-07:00",
+      "label": "moritzWa/cronus: AI Smart Screen Time Desktopp App — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "moritzWa/cronus: AI Smart Screen Time Desktopp App — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:17:07-07:00",
+      "end": "2026-08-05T23:17:15-07:00",
+      "label": "Cronus — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 2,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Cronus — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:17:36-07:00",
+      "end": "2026-08-05T23:17:42-07:00",
+      "label": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:17:43-07:00",
+      "end": "2026-08-05T23:17:55-07:00",
+      "label": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:17:56-07:00",
+      "end": "2026-08-05T23:18:01-07:00",
+      "label": "DoneThat | Double your productivity — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "DoneThat | Double your productivity — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:18:05-07:00",
+      "end": "2026-08-05T23:18:36-07:00",
+      "label": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:18:38-07:00",
+      "end": "2026-08-05T23:19:36-07:00",
+      "label": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:19:37-07:00",
+      "end": "2026-08-05T23:20:01-07:00",
+      "label": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:20:02-07:00",
+      "end": "2026-08-05T23:20:25-07:00",
+      "label": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:20:26-07:00",
+      "end": "2026-08-05T23:20:56-07:00",
+      "label": "✳ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run day skill and make dashboard live"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:20:57-07:00",
+      "end": "2026-08-05T23:21:03-07:00",
+      "label": "✳ Claude Code",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude Code"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:21:33-07:00",
+      "end": "2026-08-05T23:22:00-07:00",
+      "label": "Google Calendar - August 2026 — Mozilla Firefox",
+      "app": "firefox.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "firefox.exe",
+        "title": "Google Calendar - August 2026 — Mozilla Firefox"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:22:13-07:00",
+      "end": "2026-08-05T23:22:43-07:00",
+      "label": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 3,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:24:03-07:00",
+      "end": "2026-08-05T23:24:14-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    },
+    {
+      "source": "activitywatch",
+      "start": "2026-08-05T23:24:30-07:00",
+      "end": "2026-08-05T23:24:36-07:00",
+      "label": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "weight": 0.6,
+      "event_count": 1,
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      }
+    }
+  ],
+  "events": [
+    {
+      "source": "chiefarchitect",
+      "kind": "log",
+      "start": "2026-08-05T09:50:00-07:00",
+      "end": "2026-08-05T11:56:00-07:00",
+      "title": "session open palisades_v1.plan",
+      "app": "chiefarchitect.exe",
+      "data": {
+        "plan_file": "palisades_v1.plan",
+        "synthetic": true
+      },
+      "ref": "stub-2026-08-05-0"
+    },
+    {
+      "source": "gcal",
+      "kind": "event",
+      "start": "2026-08-05T13:15:00-07:00",
+      "end": "2026-08-05T15:15:00-07:00",
+      "title": "event palisades house",
+      "app": "",
+      "data": {
+        "id": "0950535meeabej3uc6pcvdm30k",
+        "summary": "event palisades house",
+        "start": "2026-08-05T13:15:00-07:00",
+        "end": "2026-08-05T15:15:00-07:00",
+        "attendees": [],
+        "location": "",
+        "description": "",
+        "response_status": "accepted",
+        "all_day": false
+      },
+      "ref": "0950535meeabej3uc6pcvdm30k"
+    },
+    {
+      "source": "chiefarchitect",
+      "kind": "log",
+      "start": "2026-08-05T13:50:00-07:00",
+      "end": "2026-08-05T15:34:00-07:00",
+      "title": "session open palisades_v1.plan",
+      "app": "chiefarchitect.exe",
+      "data": {
+        "plan_file": "palisades_v1.plan",
+        "synthetic": true
+      },
+      "ref": "stub-2026-08-05-1"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "presence",
+      "start": "2026-08-05T21:36:46-07:00",
+      "end": "2026-08-05T22:06:22-07:00",
+      "title": "at the machine",
+      "app": "",
+      "data": {
+        "afk_watcher": true
+      },
+      "ref": ""
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:36:46-07:00",
+      "end": "2026-08-05T21:36:48-07:00",
+      "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      },
+      "ref": "1"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:36:51-07:00",
+      "end": "2026-08-05T21:36:52-07:00",
+      "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      },
+      "ref": "4"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:36:57-07:00",
+      "end": "2026-08-05T21:37:06-07:00",
+      "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      },
+      "ref": "10"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:37:12-07:00",
+      "end": "2026-08-05T21:37:15-07:00",
+      "title": "",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": ""
+      },
+      "ref": "16"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:37:19-07:00",
+      "end": "2026-08-05T21:37:31-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "20"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:37:32-07:00",
+      "end": "2026-08-05T21:37:44-07:00",
+      "title": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "21"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:37:45-07:00",
+      "end": "2026-08-05T21:37:49-07:00",
+      "title": "claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad",
+      "app": "notepad.exe",
+      "data": {
+        "app": "notepad.exe",
+        "title": "claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad"
+      },
+      "ref": "22"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:37:50-07:00",
+      "end": "2026-08-05T21:38:11-07:00",
+      "title": "*claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad",
+      "app": "notepad.exe",
+      "data": {
+        "app": "notepad.exe",
+        "title": "*claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad"
+      },
+      "ref": "23"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:38:14-07:00",
+      "end": "2026-08-05T21:45:32-07:00",
+      "title": "*claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad",
+      "app": "notepad.exe",
+      "data": {
+        "app": "notepad.exe",
+        "title": "*claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad"
+      },
+      "ref": "26"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:45:33-07:00",
+      "end": "2026-08-05T21:45:34-07:00",
+      "title": "claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad",
+      "app": "notepad.exe",
+      "data": {
+        "app": "notepad.exe",
+        "title": "claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad"
+      },
+      "ref": "27"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:45:35-07:00",
+      "end": "2026-08-05T21:45:37-07:00",
+      "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      },
+      "ref": "28"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:45:38-07:00",
+      "end": "2026-08-05T21:45:39-07:00",
+      "title": "claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad",
+      "app": "notepad.exe",
+      "data": {
+        "app": "notepad.exe",
+        "title": "claude-prompt-21252c45-2e18-414f-a0dd-3887a4898b30.md - Notepad"
+      },
+      "ref": "29"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:45:43-07:00",
+      "end": "2026-08-05T21:45:58-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "33"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:46:30-07:00",
+      "end": "2026-08-05T21:46:31-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "64"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:46:48-07:00",
+      "end": "2026-08-05T21:46:54-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      },
+      "ref": "81"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:46:55-07:00",
+      "end": "2026-08-05T21:47:43-07:00",
+      "title": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "82"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:47:54-07:00",
+      "end": "2026-08-05T21:47:55-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "93"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:48:11-07:00",
+      "end": "2026-08-05T21:48:12-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "109"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:48:25-07:00",
+      "end": "2026-08-05T21:48:27-07:00",
+      "title": "Windows PowerShell",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "Windows PowerShell"
+      },
+      "ref": "121"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:48:30-07:00",
+      "end": "2026-08-05T21:48:34-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "124"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:48:37-07:00",
+      "end": "2026-08-05T21:48:38-07:00",
+      "title": "employee tracking software hackernews - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "employee tracking software hackernews - Google Search — Mozilla Firefox"
+      },
+      "ref": "127"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:48:39-07:00",
+      "end": "2026-08-05T21:48:41-07:00",
+      "title": "employee tracking software hacker news site:news.ycombinator.com - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "employee tracking software hacker news site:news.ycombinator.com - Google Search — Mozilla Firefox"
+      },
+      "ref": "128"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:48:46-07:00",
+      "end": "2026-08-05T21:48:47-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "133"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:49:03-07:00",
+      "end": "2026-08-05T21:49:04-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "149"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:49:21-07:00",
+      "end": "2026-08-05T21:49:22-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "165"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:49:37-07:00",
+      "end": "2026-08-05T21:49:38-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "180"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:49:50-07:00",
+      "end": "2026-08-05T21:49:51-07:00",
+      "title": "source",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "source"
+      },
+      "ref": "191"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:49:53-07:00",
+      "end": "2026-08-05T21:49:54-07:00",
+      "title": "config",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "config"
+      },
+      "ref": "193"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:49:55-07:00",
+      "end": "2026-08-05T21:50:03-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++"
+      },
+      "ref": "194"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:50:04-07:00",
+      "end": "2026-08-05T21:50:14-07:00",
+      "title": "Style Configurator",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "Style Configurator"
+      },
+      "ref": "195"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:50:15-07:00",
+      "end": "2026-08-05T21:50:22-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++"
+      },
+      "ref": "196"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:50:24-07:00",
+      "end": "2026-08-05T21:50:25-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "198"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:50:27-07:00",
+      "end": "2026-08-05T21:51:06-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++"
+      },
+      "ref": "200"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:51:09-07:00",
+      "end": "2026-08-05T21:51:10-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "203"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:51:12-07:00",
+      "end": "2026-08-05T21:51:28-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\config\\config.toml - Notepad++"
+      },
+      "ref": "205"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:51:30-07:00",
+      "end": "2026-08-05T21:52:45-07:00",
+      "title": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      },
+      "ref": "207"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:52:47-07:00",
+      "end": "2026-08-05T21:53:09-07:00",
+      "title": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      },
+      "ref": "209"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:53:21-07:00",
+      "end": "2026-08-05T21:53:22-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "221"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:53:39-07:00",
+      "end": "2026-08-05T21:53:40-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "237"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:53:55-07:00",
+      "end": "2026-08-05T21:53:56-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "252"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:54:03-07:00",
+      "end": "2026-08-05T21:55:18-07:00",
+      "title": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      },
+      "ref": "259"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:55:23-07:00",
+      "end": "2026-08-05T21:55:27-07:00",
+      "title": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      },
+      "ref": "264"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:55:39-07:00",
+      "end": "2026-08-05T21:55:40-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "276"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:55:57-07:00",
+      "end": "2026-08-05T21:55:58-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "292"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:56:14-07:00",
+      "end": "2026-08-05T21:56:15-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "308"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:56:30-07:00",
+      "end": "2026-08-05T21:56:31-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "323"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:56:47-07:00",
+      "end": "2026-08-05T21:56:48-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "338"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:56:59-07:00",
+      "end": "2026-08-05T21:57:01-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "349"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:57:04-07:00",
+      "end": "2026-08-05T21:57:05-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "352"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:57:21-07:00",
+      "end": "2026-08-05T21:57:23-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "368"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:57:39-07:00",
+      "end": "2026-08-05T21:57:40-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "384"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:57:55-07:00",
+      "end": "2026-08-05T21:57:56-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "399"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:58:12-07:00",
+      "end": "2026-08-05T21:58:13-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "414"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:58:28-07:00",
+      "end": "2026-08-05T21:58:29-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "429"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:58:45-07:00",
+      "end": "2026-08-05T21:58:46-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "445"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:59:03-07:00",
+      "end": "2026-08-05T21:59:04-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "463"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:59:20-07:00",
+      "end": "2026-08-05T21:59:21-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "479"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:59:27-07:00",
+      "end": "2026-08-05T21:59:28-07:00",
+      "title": "Bossware is a big legal risk | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Bossware is a big legal risk | Hacker News — Mozilla Firefox"
+      },
+      "ref": "486"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:59:30-07:00",
+      "end": "2026-08-05T21:59:31-07:00",
+      "title": "✳ Fix video pipeline decode error at end",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Fix video pipeline decode error at end"
+      },
+      "ref": "488"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T21:59:32-07:00",
+      "end": "2026-08-05T21:59:47-07:00",
+      "title": "✳ Claude Code",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude Code"
+      },
+      "ref": "489"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:00:05-07:00",
+      "end": "2026-08-05T22:00:06-07:00",
+      "title": "⠐ Set up local sync for Google Drive folder",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up local sync for Google Drive folder"
+      },
+      "ref": "507"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:00:08-07:00",
+      "end": "2026-08-05T22:00:15-07:00",
+      "title": "✳ Set up local sync for Google Drive folder",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up local sync for Google Drive folder"
+      },
+      "ref": "509"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:00:19-07:00",
+      "end": "2026-08-05T22:00:20-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "512"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:00:32-07:00",
+      "end": "2026-08-05T22:00:35-07:00",
+      "title": "✳ Claude for business accounting tools",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude for business accounting tools"
+      },
+      "ref": "524"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:00:37-07:00",
+      "end": "2026-08-05T22:00:40-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "526"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:00:54-07:00",
+      "end": "2026-08-05T22:00:55-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "540"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:01:13-07:00",
+      "end": "2026-08-05T22:01:14-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "557"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:01:29-07:00",
+      "end": "2026-08-05T22:01:30-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "572"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:01:46-07:00",
+      "end": "2026-08-05T22:01:47-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "587"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:01:53-07:00",
+      "end": "2026-08-05T22:02:07-07:00",
+      "title": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      },
+      "ref": "593"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:02:08-07:00",
+      "end": "2026-08-05T22:02:09-07:00",
+      "title": "",
+      "app": "unknown",
+      "data": {
+        "app": "unknown",
+        "title": ""
+      },
+      "ref": "594"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:02:10-07:00",
+      "end": "2026-08-05T22:02:26-07:00",
+      "title": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      },
+      "ref": "595"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:02:30-07:00",
+      "end": "2026-08-05T22:02:31-07:00",
+      "title": "C:\\Program Files\\Google\\Drive File Stream\\129.0.1.0\\GoogleDriveFS.exe",
+      "app": "GoogleDriveFS.exe",
+      "data": {
+        "app": "GoogleDriveFS.exe",
+        "title": "C:\\Program Files\\Google\\Drive File Stream\\129.0.1.0\\GoogleDriveFS.exe"
+      },
+      "ref": "599"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:02:32-07:00",
+      "end": "2026-08-05T22:02:37-07:00",
+      "title": "Google Drive",
+      "app": "GoogleDriveFS.exe",
+      "data": {
+        "app": "GoogleDriveFS.exe",
+        "title": "Google Drive"
+      },
+      "ref": "600"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:02:39-07:00",
+      "end": "2026-08-05T22:02:42-07:00",
+      "title": "Sign in - Google Accounts — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Sign in - Google Accounts — Mozilla Firefox"
+      },
+      "ref": "602"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:02:43-07:00",
+      "end": "2026-08-05T22:02:45-07:00",
+      "title": "Authentication Status — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Authentication Status — Mozilla Firefox"
+      },
+      "ref": "603"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:02:48-07:00",
+      "end": "2026-08-05T22:02:50-07:00",
+      "title": "",
+      "app": "unknown",
+      "data": {
+        "app": "unknown",
+        "title": ""
+      },
+      "ref": "605"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:02:55-07:00",
+      "end": "2026-08-05T22:02:56-07:00",
+      "title": "Google Drive",
+      "app": "GoogleDriveFS.exe",
+      "data": {
+        "app": "GoogleDriveFS.exe",
+        "title": "Google Drive"
+      },
+      "ref": "610"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:02:57-07:00",
+      "end": "2026-08-05T22:02:58-07:00",
+      "title": "Bossware is a big legal risk | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Bossware is a big legal risk | Hacker News — Mozilla Firefox"
+      },
+      "ref": "611"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:03:04-07:00",
+      "end": "2026-08-05T22:03:05-07:00",
+      "title": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      },
+      "ref": "617"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:03:06-07:00",
+      "end": "2026-08-05T22:03:23-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "618"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:03:24-07:00",
+      "end": "2026-08-05T22:03:25-07:00",
+      "title": "Bossware is a big legal risk | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Bossware is a big legal risk | Hacker News — Mozilla Firefox"
+      },
+      "ref": "619"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:03:26-07:00",
+      "end": "2026-08-05T22:03:41-07:00",
+      "title": "Google Drive",
+      "app": "GoogleDriveFS.exe",
+      "data": {
+        "app": "GoogleDriveFS.exe",
+        "title": "Google Drive"
+      },
+      "ref": "620"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:03:44-07:00",
+      "end": "2026-08-05T22:03:45-07:00",
+      "title": "Other computers",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Other computers"
+      },
+      "ref": "623"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:03:46-07:00",
+      "end": "2026-08-05T22:04:01-07:00",
+      "title": "charlie_macbook",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "charlie_macbook"
+      },
+      "ref": "624"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:02-07:00",
+      "end": "2026-08-05T22:04:03-07:00",
+      "title": "Shortcut",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Shortcut"
+      },
+      "ref": "625"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:04-07:00",
+      "end": "2026-08-05T22:04:05-07:00",
+      "title": "charlie_macbook",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "charlie_macbook"
+      },
+      "ref": "626"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:06-07:00",
+      "end": "2026-08-05T22:04:12-07:00",
+      "title": "Desktop",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      },
+      "ref": "627"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:13-07:00",
+      "end": "2026-08-05T22:04:16-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "628"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:17-07:00",
+      "end": "2026-08-05T22:04:18-07:00",
+      "title": "Desktop",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      },
+      "ref": "629"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:19-07:00",
+      "end": "2026-08-05T22:04:20-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "630"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:23-07:00",
+      "end": "2026-08-05T22:04:24-07:00",
+      "title": "Windows PowerShell",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "Windows PowerShell"
+      },
+      "ref": "633"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:25-07:00",
+      "end": "2026-08-05T22:04:28-07:00",
+      "title": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      },
+      "ref": "634"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:29-07:00",
+      "end": "2026-08-05T22:04:33-07:00",
+      "title": "Select a folder to add in Folder as Workspace panel",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "Select a folder to add in Folder as Workspace panel"
+      },
+      "ref": "635"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:34-07:00",
+      "end": "2026-08-05T22:04:37-07:00",
+      "title": "*new 21 - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 21 - Notepad++"
+      },
+      "ref": "636"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:38-07:00",
+      "end": "2026-08-05T22:04:39-07:00",
+      "title": "G:\\Other computers\\charlie_macbook\\notes\\macbook_only\\projects.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\macbook_only\\projects.md - Notepad++"
+      },
+      "ref": "637"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:40-07:00",
+      "end": "2026-08-05T22:04:44-07:00",
+      "title": "G:\\Other computers\\charlie_macbook\\notes\\macbook_only\\scripts.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\macbook_only\\scripts.md - Notepad++"
+      },
+      "ref": "638"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:04:45-07:00",
+      "end": "2026-08-05T22:04:46-07:00",
+      "title": "G:\\Other computers\\charlie_macbook\\notes\\daily\\log_9_5_26.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\daily\\log_9_5_26.md - Notepad++"
+      },
+      "ref": "639"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:05:02-07:00",
+      "end": "2026-08-05T22:05:03-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "655"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:05:18-07:00",
+      "end": "2026-08-05T22:05:19-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "670"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:05:35-07:00",
+      "end": "2026-08-05T22:05:36-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "685"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:05:40-07:00",
+      "end": "2026-08-05T22:05:42-07:00",
+      "title": "Bossware is a big legal risk | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Bossware is a big legal risk | Hacker News — Mozilla Firefox"
+      },
+      "ref": "689"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:05:45-07:00",
+      "end": "2026-08-05T22:06:08-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "692"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:06:09-07:00",
+      "end": "2026-08-05T22:06:10-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "693"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:06:11-07:00",
+      "end": "2026-08-05T22:06:12-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "694"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:06:27-07:00",
+      "end": "2026-08-05T22:06:28-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "709"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:06:44-07:00",
+      "end": "2026-08-05T22:06:45-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "725"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:07:01-07:00",
+      "end": "2026-08-05T22:07:02-07:00",
+      "title": "⠂ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "740"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:07:17-07:00",
+      "end": "2026-08-05T22:07:18-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "755"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:07:35-07:00",
+      "end": "2026-08-05T22:07:36-07:00",
+      "title": "⠐ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "771"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:07:52-07:00",
+      "end": "2026-08-05T22:08:42-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "787"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:08:43-07:00",
+      "end": "2026-08-05T22:23:10-07:00",
+      "title": "",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": ""
+      },
+      "ref": "788"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "presence",
+      "start": "2026-08-05T22:23:12-07:00",
+      "end": "2026-08-05T23:25:08-07:00",
+      "title": "at the machine",
+      "app": "",
+      "data": {
+        "afk_watcher": true
+      },
+      "ref": ""
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:23:13-07:00",
+      "end": "2026-08-05T22:23:14-07:00",
+      "title": "✳ Set up local sync for Google Drive folder",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up local sync for Google Drive folder"
+      },
+      "ref": "796"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:23:15-07:00",
+      "end": "2026-08-05T22:23:40-07:00",
+      "title": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "797"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:23:41-07:00",
+      "end": "2026-08-05T22:25:17-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "799"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:25:18-07:00",
+      "end": "2026-08-05T22:25:19-07:00",
+      "title": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "800"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:25:21-07:00",
+      "end": "2026-08-05T22:25:28-07:00",
+      "title": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "802"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:25:29-07:00",
+      "end": "2026-08-05T22:25:35-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "803"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:25:37-07:00",
+      "end": "2026-08-05T22:25:46-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "805"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:25:48-07:00",
+      "end": "2026-08-05T22:25:56-07:00",
+      "title": "Google Drive",
+      "app": "GoogleDriveFS.exe",
+      "data": {
+        "app": "GoogleDriveFS.exe",
+        "title": "Google Drive"
+      },
+      "ref": "807"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:25:57-07:00",
+      "end": "2026-08-05T22:25:59-07:00",
+      "title": "",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": ""
+      },
+      "ref": "808"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:26:01-07:00",
+      "end": "2026-08-05T22:26:03-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "810"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:26:04-07:00",
+      "end": "2026-08-05T22:26:05-07:00",
+      "title": "Desktop",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      },
+      "ref": "811"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:26:06-07:00",
+      "end": "2026-08-05T22:26:10-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "812"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:26:11-07:00",
+      "end": "2026-08-05T22:26:12-07:00",
+      "title": "Desktop",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      },
+      "ref": "813"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:26:13-07:00",
+      "end": "2026-08-05T22:26:20-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "814"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:26:21-07:00",
+      "end": "2026-08-05T22:26:28-07:00",
+      "title": "pc_documentation",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "pc_documentation"
+      },
+      "ref": "815"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:26:31-07:00",
+      "end": "2026-08-05T22:26:40-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "818"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:26:41-07:00",
+      "end": "2026-08-05T22:26:45-07:00",
+      "title": "windows_desktop_only",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "windows_desktop_only"
+      },
+      "ref": "819"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:26:46-07:00",
+      "end": "2026-08-05T22:26:54-07:00",
+      "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\programs.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\programs.md - Notepad++"
+      },
+      "ref": "820"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:26:55-07:00",
+      "end": "2026-08-05T22:27:28-07:00",
+      "title": "*G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\programs.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\programs.md - Notepad++"
+      },
+      "ref": "821"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:27:29-07:00",
+      "end": "2026-08-05T22:27:30-07:00",
+      "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\programs.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\programs.md - Notepad++"
+      },
+      "ref": "822"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:27:33-07:00",
+      "end": "2026-08-05T22:27:35-07:00",
+      "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\pdf_document_files.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\pdf_document_files.md - Notepad++"
+      },
+      "ref": "825"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:27:39-07:00",
+      "end": "2026-08-05T22:27:40-07:00",
+      "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\noodlemagazine_ytdlp.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\noodlemagazine_ytdlp.md - Notepad++"
+      },
+      "ref": "829"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:27:44-07:00",
+      "end": "2026-08-05T22:27:45-07:00",
+      "title": "windows_desktop_only",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "windows_desktop_only"
+      },
+      "ref": "833"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:27:46-07:00",
+      "end": "2026-08-05T22:27:49-07:00",
+      "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\global_claude_md.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\windows_desktop_only\\global_claude_md.md - Notepad++"
+      },
+      "ref": "834"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:27:52-07:00",
+      "end": "2026-08-05T22:27:53-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "837"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:27:54-07:00",
+      "end": "2026-08-05T22:27:56-07:00",
+      "title": "",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": ""
+      },
+      "ref": "838"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:27:59-07:00",
+      "end": "2026-08-05T22:28:00-07:00",
+      "title": "Desktop",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      },
+      "ref": "840"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:01-07:00",
+      "end": "2026-08-05T22:28:04-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "841"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:05-07:00",
+      "end": "2026-08-05T22:28:14-07:00",
+      "title": "journal",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "journal"
+      },
+      "ref": "842"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:16-07:00",
+      "end": "2026-08-05T22:28:17-07:00",
+      "title": "game_engine",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "game_engine"
+      },
+      "ref": "844"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:18-07:00",
+      "end": "2026-08-05T22:28:19-07:00",
+      "title": "bike_game",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "bike_game"
+      },
+      "ref": "845"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:22-07:00",
+      "end": "2026-08-05T22:28:37-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "848"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:38-07:00",
+      "end": "2026-08-05T22:28:40-07:00",
+      "title": "journal",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "journal"
+      },
+      "ref": "849"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:41-07:00",
+      "end": "2026-08-05T22:28:46-07:00",
+      "title": "C:\\Users\\charl\\Desktop\\notes\\journal\\log_5_2026.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\Desktop\\notes\\journal\\log_5_2026.md - Notepad++"
+      },
+      "ref": "850"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:48-07:00",
+      "end": "2026-08-05T22:28:49-07:00",
+      "title": "journal",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "journal"
+      },
+      "ref": "852"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:51-07:00",
+      "end": "2026-08-05T22:28:56-07:00",
+      "title": "journal",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "journal"
+      },
+      "ref": "854"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:57-07:00",
+      "end": "2026-08-05T22:28:58-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "855"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:28:59-07:00",
+      "end": "2026-08-05T22:29:02-07:00",
+      "title": "Desktop",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      },
+      "ref": "856"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:29:03-07:00",
+      "end": "2026-08-05T22:29:05-07:00",
+      "title": "Documents",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Documents"
+      },
+      "ref": "857"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:29:06-07:00",
+      "end": "2026-08-05T22:29:08-07:00",
+      "title": "Journal",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Journal"
+      },
+      "ref": "858"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:29:13-07:00",
+      "end": "2026-08-05T22:29:15-07:00",
+      "title": "Documents",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Documents"
+      },
+      "ref": "863"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:29:17-07:00",
+      "end": "2026-08-05T22:29:18-07:00",
+      "title": "Documents",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Documents"
+      },
+      "ref": "865"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:29:22-07:00",
+      "end": "2026-08-05T22:29:25-07:00",
+      "title": "Documents",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Documents"
+      },
+      "ref": "869"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:29:26-07:00",
+      "end": "2026-08-05T22:29:27-07:00",
+      "title": "Everything",
+      "app": "Everything.exe",
+      "data": {
+        "app": "Everything.exe",
+        "title": "Everything"
+      },
+      "ref": "870"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:29:29-07:00",
+      "end": "2026-08-05T22:29:36-07:00",
+      "title": "notes/ - Everything",
+      "app": "Everything.exe",
+      "data": {
+        "app": "Everything.exe",
+        "title": "notes/ - Everything"
+      },
+      "ref": "871"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:29:38-07:00",
+      "end": "2026-08-05T22:29:47-07:00",
+      "title": "notes/ .md - Everything",
+      "app": "Everything.exe",
+      "data": {
+        "app": "Everything.exe",
+        "title": "notes/ .md - Everything"
+      },
+      "ref": "873"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:29:49-07:00",
+      "end": "2026-08-05T22:29:55-07:00",
+      "title": "Desktop",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      },
+      "ref": "875"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:29:56-07:00",
+      "end": "2026-08-05T22:30:03-07:00",
+      "title": "C:\\Users\\charl\\.claude\\CLAUDE.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\.claude\\CLAUDE.md - Notepad++"
+      },
+      "ref": "876"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:30:05-07:00",
+      "end": "2026-08-05T22:30:22-07:00",
+      "title": "Desktop",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      },
+      "ref": "878"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:30:23-07:00",
+      "end": "2026-08-05T22:30:24-07:00",
+      "title": "keep",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "keep"
+      },
+      "ref": "879"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:30:25-07:00",
+      "end": "2026-08-05T22:30:29-07:00",
+      "title": "Desktop",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      },
+      "ref": "880"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:30:30-07:00",
+      "end": "2026-08-05T22:30:35-07:00",
+      "title": "Charles Weiler",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Charles Weiler"
+      },
+      "ref": "881"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:30:36-07:00",
+      "end": "2026-08-05T22:30:37-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "882"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:30:38-07:00",
+      "end": "2026-08-05T22:30:43-07:00",
+      "title": "journal",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "journal"
+      },
+      "ref": "883"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:30:44-07:00",
+      "end": "2026-08-05T22:30:46-07:00",
+      "title": "Desktop",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Desktop"
+      },
+      "ref": "884"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:30:47-07:00",
+      "end": "2026-08-05T22:31:01-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "885"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:02-07:00",
+      "end": "2026-08-05T22:31:06-07:00",
+      "title": "sessions",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "sessions"
+      },
+      "ref": "886"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:07-07:00",
+      "end": "2026-08-05T22:31:08-07:00",
+      "title": "Rename",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "Rename"
+      },
+      "ref": "887"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:09-07:00",
+      "end": "2026-08-05T22:31:10-07:00",
+      "title": "sessions",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "sessions"
+      },
+      "ref": "888"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:11-07:00",
+      "end": "2026-08-05T22:31:18-07:00",
+      "title": "G:\\Other computers\\charlie_macbook\\notes\\sessions\\how_money_works.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "G:\\Other computers\\charlie_macbook\\notes\\sessions\\how_money_works.md - Notepad++"
+      },
+      "ref": "889"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:22-07:00",
+      "end": "2026-08-05T22:31:23-07:00",
+      "title": "notes",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "notes"
+      },
+      "ref": "893"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:25-07:00",
+      "end": "2026-08-05T22:31:26-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "895"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:27-07:00",
+      "end": "2026-08-05T22:31:32-07:00",
+      "title": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "896"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:35-07:00",
+      "end": "2026-08-05T22:31:38-07:00",
+      "title": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "899"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:40-07:00",
+      "end": "2026-08-05T22:31:48-07:00",
+      "title": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "901"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:57-07:00",
+      "end": "2026-08-05T22:31:58-07:00",
+      "title": "source",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "source"
+      },
+      "ref": "910"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:31:59-07:00",
+      "end": "2026-08-05T22:32:02-07:00",
+      "title": "TimeTrackerMVP",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "TimeTrackerMVP"
+      },
+      "ref": "911"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:32:03-07:00",
+      "end": "2026-08-05T22:32:25-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\README.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\README.md - Notepad++"
+      },
+      "ref": "912"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:32:29-07:00",
+      "end": "2026-08-05T22:32:48-07:00",
+      "title": "✳ Set up ActivityWatch for time tracking MVP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Set up ActivityWatch for time tracking MVP"
+      },
+      "ref": "915"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:32:49-07:00",
+      "end": "2026-08-05T22:34:32-07:00",
+      "title": "✳ Claude Code",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude Code"
+      },
+      "ref": "916"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:34:45-07:00",
+      "end": "2026-08-05T22:34:46-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "929"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:34:54-07:00",
+      "end": "2026-08-05T22:35:19-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "936"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:35:26-07:00",
+      "end": "2026-08-05T22:35:27-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "943"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:35:40-07:00",
+      "end": "2026-08-05T22:35:42-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "955"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:35:43-07:00",
+      "end": "2026-08-05T22:36:04-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "956"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:36:08-07:00",
+      "end": "2026-08-05T22:36:15-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "960"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:36:16-07:00",
+      "end": "2026-08-05T22:36:20-07:00",
+      "title": "Screen snipping",
+      "app": "ScreenClippingHost.exe",
+      "data": {
+        "app": "ScreenClippingHost.exe",
+        "title": "Screen snipping"
+      },
+      "ref": "961"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:36:21-07:00",
+      "end": "2026-08-05T22:36:22-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "962"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:36:24-07:00",
+      "end": "2026-08-05T22:36:38-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "964"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:36:40-07:00",
+      "end": "2026-08-05T22:36:41-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "966"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:36:42-07:00",
+      "end": "2026-08-05T22:36:43-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "967"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:36:44-07:00",
+      "end": "2026-08-05T22:36:47-07:00",
+      "title": "Screen snipping",
+      "app": "ScreenClippingHost.exe",
+      "data": {
+        "app": "ScreenClippingHost.exe",
+        "title": "Screen snipping"
+      },
+      "ref": "968"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:36:49-07:00",
+      "end": "2026-08-05T22:36:51-07:00",
+      "title": "Snip & Sketch",
+      "app": "ApplicationFrameHost.exe",
+      "data": {
+        "app": "ApplicationFrameHost.exe",
+        "title": "Snip & Sketch"
+      },
+      "ref": "970"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:36:52-07:00",
+      "end": "2026-08-05T22:36:53-07:00",
+      "title": "Save As",
+      "app": "PickerHost.exe",
+      "data": {
+        "app": "PickerHost.exe",
+        "title": "Save As"
+      },
+      "ref": "971"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:36:55-07:00",
+      "end": "2026-08-05T22:36:58-07:00",
+      "title": "✳ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "973"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:37:07-07:00",
+      "end": "2026-08-05T22:37:08-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "981"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:37:23-07:00",
+      "end": "2026-08-05T22:37:26-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "996"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:37:40-07:00",
+      "end": "2026-08-05T22:37:41-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1010"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:37:57-07:00",
+      "end": "2026-08-05T22:37:58-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1025"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:38:13-07:00",
+      "end": "2026-08-05T22:38:14-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1040"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:38:21-07:00",
+      "end": "2026-08-05T22:39:31-07:00",
+      "title": "✳ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1047"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:39:35-07:00",
+      "end": "2026-08-05T22:39:36-07:00",
+      "title": "Claude",
+      "app": "claude.exe",
+      "data": {
+        "app": "claude.exe",
+        "title": "Claude"
+      },
+      "ref": "1051"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:39:38-07:00",
+      "end": "2026-08-05T22:39:39-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "1053"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:39:40-07:00",
+      "end": "2026-08-05T22:39:42-07:00",
+      "title": "Bossware is a big legal risk | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Bossware is a big legal risk | Hacker News — Mozilla Firefox"
+      },
+      "ref": "1054"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:39:43-07:00",
+      "end": "2026-08-05T22:39:55-07:00",
+      "title": "Active Threads | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Active Threads | Hacker News — Mozilla Firefox"
+      },
+      "ref": "1055"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:39:56-07:00",
+      "end": "2026-08-05T22:40:43-07:00",
+      "title": "Nashville uses eminent domain to block data center near zoo | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Nashville uses eminent domain to block data center near zoo | Hacker News — Mozilla Firefox"
+      },
+      "ref": "1056"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:40:45-07:00",
+      "end": "2026-08-05T22:40:46-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1058"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:41:03-07:00",
+      "end": "2026-08-05T22:41:04-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1074"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:41:19-07:00",
+      "end": "2026-08-05T22:41:20-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1089"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:41:35-07:00",
+      "end": "2026-08-05T22:41:37-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1104"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:41:53-07:00",
+      "end": "2026-08-05T22:41:54-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1120"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:42:08-07:00",
+      "end": "2026-08-05T22:42:09-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1134"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:42:25-07:00",
+      "end": "2026-08-05T22:42:26-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1149"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:42:41-07:00",
+      "end": "2026-08-05T22:43:18-07:00",
+      "title": "✳ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1164"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:43:19-07:00",
+      "end": "2026-08-05T22:43:20-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\README.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\README.md - Notepad++"
+      },
+      "ref": "1165"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:43:22-07:00",
+      "end": "2026-08-05T22:48:16-07:00",
+      "title": "*new 22 - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 22 - Notepad++"
+      },
+      "ref": "1167"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:48:17-07:00",
+      "end": "2026-08-05T22:48:18-07:00",
+      "title": "✳ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1168"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:48:25-07:00",
+      "end": "2026-08-05T22:48:26-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1175"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:48:41-07:00",
+      "end": "2026-08-05T22:48:42-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1190"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:48:50-07:00",
+      "end": "2026-08-05T22:48:52-07:00",
+      "title": "*new 22 - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*new 22 - Notepad++"
+      },
+      "ref": "1198"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:48:53-07:00",
+      "end": "2026-08-05T22:48:57-07:00",
+      "title": "",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": ""
+      },
+      "ref": "1199"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:48:59-07:00",
+      "end": "2026-08-05T22:49:16-07:00",
+      "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      },
+      "ref": "1201"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:49:22-07:00",
+      "end": "2026-08-05T22:49:24-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      },
+      "ref": "1207"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:49:25-07:00",
+      "end": "2026-08-05T22:49:34-07:00",
+      "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      },
+      "ref": "1208"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:49:41-07:00",
+      "end": "2026-08-05T22:50:09-07:00",
+      "title": "✳ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1214"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:50:11-07:00",
+      "end": "2026-08-05T22:50:12-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1216"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:50:28-07:00",
+      "end": "2026-08-05T22:50:29-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1231"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:50:45-07:00",
+      "end": "2026-08-05T22:50:46-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1247"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:51:01-07:00",
+      "end": "2026-08-05T22:51:02-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1262"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:51:18-07:00",
+      "end": "2026-08-05T22:51:19-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1277"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:51:34-07:00",
+      "end": "2026-08-05T22:51:35-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1292"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:51:51-07:00",
+      "end": "2026-08-05T22:51:52-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1307"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:52:07-07:00",
+      "end": "2026-08-05T22:52:08-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1322"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:52:23-07:00",
+      "end": "2026-08-05T22:52:24-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1337"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:52:40-07:00",
+      "end": "2026-08-05T22:52:41-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1352"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:52:56-07:00",
+      "end": "2026-08-05T22:52:57-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1367"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:53:14-07:00",
+      "end": "2026-08-05T22:53:15-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1383"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:53:31-07:00",
+      "end": "2026-08-05T22:53:32-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1401"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:53:46-07:00",
+      "end": "2026-08-05T22:53:47-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1415"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:54:04-07:00",
+      "end": "2026-08-05T22:54:05-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1432"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:54:20-07:00",
+      "end": "2026-08-05T22:54:21-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1447"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:54:38-07:00",
+      "end": "2026-08-05T22:54:39-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1463"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:54:55-07:00",
+      "end": "2026-08-05T22:54:56-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1479"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:55:11-07:00",
+      "end": "2026-08-05T22:55:12-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1494"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:55:28-07:00",
+      "end": "2026-08-05T22:55:29-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1509"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:55:45-07:00",
+      "end": "2026-08-05T22:55:46-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1526"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:56:02-07:00",
+      "end": "2026-08-05T22:56:03-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1541"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:56:19-07:00",
+      "end": "2026-08-05T22:56:20-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1557"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:56:36-07:00",
+      "end": "2026-08-05T22:56:37-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1573"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:56:55-07:00",
+      "end": "2026-08-05T22:56:56-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1590"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:57:11-07:00",
+      "end": "2026-08-05T22:57:12-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1605"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:57:30-07:00",
+      "end": "2026-08-05T22:57:31-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1622"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:57:48-07:00",
+      "end": "2026-08-05T22:57:49-07:00",
+      "title": "timetracker",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "timetracker"
+      },
+      "ref": "1639"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:57:50-07:00",
+      "end": "2026-08-05T22:57:58-07:00",
+      "title": "TimeTrackerMVP",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "TimeTrackerMVP"
+      },
+      "ref": "1640"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:58:03-07:00",
+      "end": "2026-08-05T22:58:04-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1645"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:58:19-07:00",
+      "end": "2026-08-05T22:58:20-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1659"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:58:36-07:00",
+      "end": "2026-08-05T22:58:37-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1675"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:58:40-07:00",
+      "end": "2026-08-05T22:58:52-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "1678"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:59:05-07:00",
+      "end": "2026-08-05T22:59:06-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1690"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:59:23-07:00",
+      "end": "2026-08-05T22:59:35-07:00",
+      "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "*C:\\Users\\charl\\source\\TimeTrackerMVP\\docs\\overview.md - Notepad++"
+      },
+      "ref": "1707"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:59:42-07:00",
+      "end": "2026-08-05T22:59:43-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1713"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T22:59:58-07:00",
+      "end": "2026-08-05T22:59:59-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1728"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:00:14-07:00",
+      "end": "2026-08-05T23:00:15-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1743"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:00:19-07:00",
+      "end": "2026-08-05T23:00:28-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "1746"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:00:32-07:00",
+      "end": "2026-08-05T23:00:33-07:00",
+      "title": "",
+      "app": "unknown",
+      "data": {
+        "app": "unknown",
+        "title": ""
+      },
+      "ref": "1750"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:00:34-07:00",
+      "end": "2026-08-05T23:00:35-07:00",
+      "title": "",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": ""
+      },
+      "ref": "1751"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:00:41-07:00",
+      "end": "2026-08-05T23:00:42-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1757"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:00:55-07:00",
+      "end": "2026-08-05T23:02:46-07:00",
+      "title": "ActivityWatch — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ActivityWatch — Mozilla Firefox"
+      },
+      "ref": "1769"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:02:54-07:00",
+      "end": "2026-08-05T23:02:55-07:00",
+      "title": "⠂ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1777"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:02:58-07:00",
+      "end": "2026-08-05T23:03:01-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++"
+      },
+      "ref": "1780"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:03:02-07:00",
+      "end": "2026-08-05T23:03:04-07:00",
+      "title": "TimeTrackerMVP",
+      "app": "explorer.exe",
+      "data": {
+        "app": "explorer.exe",
+        "title": "TimeTrackerMVP"
+      },
+      "ref": "1781"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:03:07-07:00",
+      "end": "2026-08-05T23:05:28-07:00",
+      "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++",
+      "app": "notepad++.exe",
+      "data": {
+        "app": "notepad++.exe",
+        "title": "C:\\Users\\charl\\source\\TimeTrackerMVP\\.claude\\skills\\day\\SKILL.md - Notepad++"
+      },
+      "ref": "1784"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:05:35-07:00",
+      "end": "2026-08-05T23:05:38-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "1791"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:05:50-07:00",
+      "end": "2026-08-05T23:05:51-07:00",
+      "title": "⠐ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1803"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:06:08-07:00",
+      "end": "2026-08-05T23:06:11-07:00",
+      "title": "Nashville uses eminent domain to block data center near zoo | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Nashville uses eminent domain to block data center near zoo | Hacker News — Mozilla Firefox"
+      },
+      "ref": "1819"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:06:13-07:00",
+      "end": "2026-08-05T23:06:15-07:00",
+      "title": "Nashville uses eminent domain to block data center near zoo | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Nashville uses eminent domain to block data center near zoo | Hacker News — Mozilla Firefox"
+      },
+      "ref": "1821"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:06:16-07:00",
+      "end": "2026-08-05T23:06:19-07:00",
+      "title": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      },
+      "ref": "1822"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:06:20-07:00",
+      "end": "2026-08-05T23:06:22-07:00",
+      "title": "activitywatch hacker nws - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "activitywatch hacker nws - Google Search — Mozilla Firefox"
+      },
+      "ref": "1823"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:06:23-07:00",
+      "end": "2026-08-05T23:06:37-07:00",
+      "title": "I use ActivityWatch which has a browser and vs code plugin and it just tracks wh... | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "I use ActivityWatch which has a browser and vs code plugin and it just tracks wh... | Hacker News — Mozilla Firefox"
+      },
+      "ref": "1824"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:06:39-07:00",
+      "end": "2026-08-05T23:06:42-07:00",
+      "title": "Show HN: Time-tracker that helps me with context switches and documentation | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Time-tracker that helps me with context switches and documentation | Hacker News — Mozilla Firefox"
+      },
+      "ref": "1825"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:06:44-07:00",
+      "end": "2026-08-05T23:08:34-07:00",
+      "title": "✳ Implement intelligent activity grouping with Agent MCP",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Implement intelligent activity grouping with Agent MCP"
+      },
+      "ref": "1827"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:08:35-07:00",
+      "end": "2026-08-05T23:08:40-07:00",
+      "title": "✳ Claude Code",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude Code"
+      },
+      "ref": "1828"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:08:52-07:00",
+      "end": "2026-08-05T23:08:53-07:00",
+      "title": "⠐ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run day skill and make dashboard live"
+      },
+      "ref": "1840"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:09:09-07:00",
+      "end": "2026-08-05T23:09:10-07:00",
+      "title": "⠂ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Run day skill and make dashboard live"
+      },
+      "ref": "1855"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:09:26-07:00",
+      "end": "2026-08-05T23:09:27-07:00",
+      "title": "⠂ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Run day skill and make dashboard live"
+      },
+      "ref": "1871"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:09:43-07:00",
+      "end": "2026-08-05T23:09:44-07:00",
+      "title": "⠐ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run day skill and make dashboard live"
+      },
+      "ref": "1886"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:10:00-07:00",
+      "end": "2026-08-05T23:10:01-07:00",
+      "title": "⠐ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run day skill and make dashboard live"
+      },
+      "ref": "1902"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:10:17-07:00",
+      "end": "2026-08-05T23:10:18-07:00",
+      "title": "⠐ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run day skill and make dashboard live"
+      },
+      "ref": "1918"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:10:26-07:00",
+      "end": "2026-08-05T23:10:33-07:00",
+      "title": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      },
+      "ref": "1925"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:10:35-07:00",
+      "end": "2026-08-05T23:10:37-07:00",
+      "title": "⠂ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Run day skill and make dashboard live"
+      },
+      "ref": "1927"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:10:49-07:00",
+      "end": "2026-08-05T23:11:31-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "1939"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:11:32-07:00",
+      "end": "2026-08-05T23:11:41-07:00",
+      "title": "✳ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run day skill and make dashboard live"
+      },
+      "ref": "1940"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:11:42-07:00",
+      "end": "2026-08-05T23:11:48-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "1941"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:11:49-07:00",
+      "end": "2026-08-05T23:12:30-07:00",
+      "title": "✳ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run day skill and make dashboard live"
+      },
+      "ref": "1942"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:12:47-07:00",
+      "end": "2026-08-05T23:12:49-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "1958"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:13:07-07:00",
+      "end": "2026-08-05T23:13:08-07:00",
+      "title": "⠂ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Run day skill and make dashboard live"
+      },
+      "ref": "1975"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:13:22-07:00",
+      "end": "2026-08-05T23:13:25-07:00",
+      "title": "✳ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run day skill and make dashboard live"
+      },
+      "ref": "1989"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:13:27-07:00",
+      "end": "2026-08-05T23:13:41-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "1991"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:13:42-07:00",
+      "end": "2026-08-05T23:13:46-07:00",
+      "title": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      },
+      "ref": "1992"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:13:47-07:00",
+      "end": "2026-08-05T23:13:51-07:00",
+      "title": "ai time tracking software - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracking software - Google Search — Mozilla Firefox"
+      },
+      "ref": "1993"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:13:54-07:00",
+      "end": "2026-08-05T23:13:58-07:00",
+      "title": "Show HN: Cronus – Context-aware AI time tracker for macOS | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Cronus – Context-aware AI time tracker for macOS | Hacker News — Mozilla Firefox"
+      },
+      "ref": "1996"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:13:59-07:00",
+      "end": "2026-08-05T23:14:00-07:00",
+      "title": "ai time tracking software hacker news - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracking software hacker news - Google Search — Mozilla Firefox"
+      },
+      "ref": "1997"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:14:02-07:00",
+      "end": "2026-08-05T23:15:15-07:00",
+      "title": "Cronus — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Cronus — Mozilla Firefox"
+      },
+      "ref": "1999"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:15:17-07:00",
+      "end": "2026-08-05T23:15:34-07:00",
+      "title": "moritzWa/cronus: AI Smart Screen Time Desktopp App — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "moritzWa/cronus: AI Smart Screen Time Desktopp App — Mozilla Firefox"
+      },
+      "ref": "2001"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:15:35-07:00",
+      "end": "2026-08-05T23:15:45-07:00",
+      "title": "Cronus — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Cronus — Mozilla Firefox"
+      },
+      "ref": "2002"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:15:46-07:00",
+      "end": "2026-08-05T23:16:19-07:00",
+      "title": "I stopped tracking my time. Now I can't focus | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "I stopped tracking my time. Now I can't focus | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2003"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:16:21-07:00",
+      "end": "2026-08-05T23:16:38-07:00",
+      "title": "✳ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run day skill and make dashboard live"
+      },
+      "ref": "2005"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:16:39-07:00",
+      "end": "2026-08-05T23:16:46-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2006"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:16:48-07:00",
+      "end": "2026-08-05T23:16:49-07:00",
+      "title": "Cronus — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Cronus — Mozilla Firefox"
+      },
+      "ref": "2008"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:16:51-07:00",
+      "end": "2026-08-05T23:16:53-07:00",
+      "title": "Cronus — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Cronus — Mozilla Firefox"
+      },
+      "ref": "2010"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:16:54-07:00",
+      "end": "2026-08-05T23:17:06-07:00",
+      "title": "moritzWa/cronus: AI Smart Screen Time Desktopp App — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "moritzWa/cronus: AI Smart Screen Time Desktopp App — Mozilla Firefox"
+      },
+      "ref": "2011"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:07-07:00",
+      "end": "2026-08-05T23:17:08-07:00",
+      "title": "Cronus — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Cronus — Mozilla Firefox"
+      },
+      "ref": "2012"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:10-07:00",
+      "end": "2026-08-05T23:17:15-07:00",
+      "title": "Cronus — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Cronus — Mozilla Firefox"
+      },
+      "ref": "2014"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:17-07:00",
+      "end": "2026-08-05T23:17:19-07:00",
+      "title": "ai time tracking software hacker news - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracking software hacker news - Google Search — Mozilla Firefox"
+      },
+      "ref": "2016"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:20-07:00",
+      "end": "2026-08-05T23:17:22-07:00",
+      "title": "A fully automated time-tracker that feeds screenshots into llms to help you spen... | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "A fully automated time-tracker that feeds screenshots into llms to help you spen... | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2017"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:23-07:00",
+      "end": "2026-08-05T23:17:25-07:00",
+      "title": "What Is My Time Worth? Time Value Calculator | DoneThat — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "What Is My Time Worth? Time Value Calculator | DoneThat — Mozilla Firefox"
+      },
+      "ref": "2018"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:26-07:00",
+      "end": "2026-08-05T23:17:27-07:00",
+      "title": "A fully automated time-tracker that feeds screenshots into llms to help you spen... | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "A fully automated time-tracker that feeds screenshots into llms to help you spen... | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2019"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:28-07:00",
+      "end": "2026-08-05T23:17:32-07:00",
+      "title": "ai time tracking software hacker news - Google Search — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "ai time tracking software hacker news - Google Search — Mozilla Firefox"
+      },
+      "ref": "2020"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:33-07:00",
+      "end": "2026-08-05T23:17:35-07:00",
+      "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2021"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:36-07:00",
+      "end": "2026-08-05T23:17:42-07:00",
+      "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox"
+      },
+      "ref": "2022"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:43-07:00",
+      "end": "2026-08-05T23:17:55-07:00",
+      "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2023"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:17:56-07:00",
+      "end": "2026-08-05T23:18:01-07:00",
+      "title": "DoneThat | Double your productivity — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "DoneThat | Double your productivity — Mozilla Firefox"
+      },
+      "ref": "2024"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:18:02-07:00",
+      "end": "2026-08-05T23:18:03-07:00",
+      "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2025"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:18:05-07:00",
+      "end": "2026-08-05T23:18:36-07:00",
+      "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox"
+      },
+      "ref": "2027"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:18:38-07:00",
+      "end": "2026-08-05T23:19:36-07:00",
+      "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Show HN: Dayflow – A git log for your day | Hacker News — Mozilla Firefox"
+      },
+      "ref": "2029"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:19:37-07:00",
+      "end": "2026-08-05T23:20:01-07:00",
+      "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "JerryZLiu/Dayflow: The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first. — Mozilla Firefox"
+      },
+      "ref": "2030"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:20:02-07:00",
+      "end": "2026-08-05T23:20:25-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2031"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:20:26-07:00",
+      "end": "2026-08-05T23:20:56-07:00",
+      "title": "✳ Run day skill and make dashboard live",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run day skill and make dashboard live"
+      },
+      "ref": "2032"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:20:57-07:00",
+      "end": "2026-08-05T23:21:03-07:00",
+      "title": "✳ Claude Code",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Claude Code"
+      },
+      "ref": "2033"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:21:10-07:00",
+      "end": "2026-08-05T23:21:11-07:00",
+      "title": "⠂ Run day skill and regenerate daily log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Run day skill and regenerate daily log"
+      },
+      "ref": "2040"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:21:27-07:00",
+      "end": "2026-08-05T23:21:28-07:00",
+      "title": "Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Mozilla Firefox"
+      },
+      "ref": "2055"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:21:30-07:00",
+      "end": "2026-08-05T23:21:31-07:00",
+      "title": "Google Calendar — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Google Calendar — Mozilla Firefox"
+      },
+      "ref": "2057"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:21:33-07:00",
+      "end": "2026-08-05T23:22:00-07:00",
+      "title": "Google Calendar - August 2026 — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Google Calendar - August 2026 — Mozilla Firefox"
+      },
+      "ref": "2059"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:22:01-07:00",
+      "end": "2026-08-05T23:22:03-07:00",
+      "title": "✳ Run day skill and regenerate daily log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run day skill and regenerate daily log"
+      },
+      "ref": "2060"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:22:06-07:00",
+      "end": "2026-08-05T23:22:10-07:00",
+      "title": "Google Calendar - August 2026 — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Google Calendar - August 2026 — Mozilla Firefox"
+      },
+      "ref": "2063"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:22:13-07:00",
+      "end": "2026-08-05T23:22:14-07:00",
+      "title": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      },
+      "ref": "2066"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:22:30-07:00",
+      "end": "2026-08-05T23:22:33-07:00",
+      "title": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      },
+      "ref": "2082"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:22:41-07:00",
+      "end": "2026-08-05T23:22:43-07:00",
+      "title": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      },
+      "ref": "2090"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:22:47-07:00",
+      "end": "2026-08-05T23:22:48-07:00",
+      "title": "⠂ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Run daily skill and regenerate log"
+      },
+      "ref": "2093"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:23:03-07:00",
+      "end": "2026-08-05T23:23:04-07:00",
+      "title": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      },
+      "ref": "2108"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:23:19-07:00",
+      "end": "2026-08-05T23:23:20-07:00",
+      "title": "⠂ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠂ Run daily skill and regenerate log"
+      },
+      "ref": "2123"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:23:36-07:00",
+      "end": "2026-08-05T23:23:39-07:00",
+      "title": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      },
+      "ref": "2138"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:23:52-07:00",
+      "end": "2026-08-05T23:23:55-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2151"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:23:56-07:00",
+      "end": "2026-08-05T23:23:57-07:00",
+      "title": "Google Calendar - August 2026 — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "Google Calendar - August 2026 — Mozilla Firefox"
+      },
+      "ref": "2152"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:23:59-07:00",
+      "end": "2026-08-05T23:24:02-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2154"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:24:03-07:00",
+      "end": "2026-08-05T23:24:14-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2155"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:24:18-07:00",
+      "end": "2026-08-05T23:24:19-07:00",
+      "title": "⠐ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "⠐ Run daily skill and regenerate log"
+      },
+      "ref": "2159"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:24:30-07:00",
+      "end": "2026-08-05T23:24:36-07:00",
+      "title": "✳ Run daily skill and regenerate log",
+      "app": "WindowsTerminal.exe",
+      "data": {
+        "app": "WindowsTerminal.exe",
+        "title": "✳ Run daily skill and regenerate log"
+      },
+      "ref": "2170"
+    },
+    {
+      "source": "activitywatch",
+      "kind": "window",
+      "start": "2026-08-05T23:24:50-07:00",
+      "end": "2026-08-05T23:24:53-07:00",
+      "title": "TimeTracker — Mozilla Firefox",
+      "app": "firefox.exe",
+      "data": {
+        "app": "firefox.exe",
+        "title": "TimeTracker — Mozilla Firefox"
+      },
+      "ref": "2184"
+    }
+  ],
+  "notes": [
+    "source 'chiefarchitect' supplied SYNTHETIC data: STUB DATA -- 2 synthetic session(s) on palisades_v1.plan; not real activity",
+    "source 'outlook' unavailable: disabled in config.toml"
+  ]
+}
